@@ -1932,6 +1932,11 @@
     "2026-11-28": {
      "actions_dk": 1
     }
+   },
+   "46170955261-460c4a": {
+    "2026-11-28": {
+     "actions_dk": 1
+    }
    }
   },
   "gunluk": {
@@ -2073,7 +2078,7 @@
     "llm_yedek": 1
    },
    "2026-11-28": {
-    "actions_dk": 62,
+    "actions_dk": 63,
     "uretilen": 9,
     "render_sn": 656.2,
     "render_n": 9,
