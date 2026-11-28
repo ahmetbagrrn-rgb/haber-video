@@ -346,7 +346,8 @@ def queue_or_publish(results, st, header):
     lines = [header, ""]
     for r in results:
         ch = CHANNEL_NAMES.get(r["lang"], r["lang"])
-        lines.append(f"• {ch}{' + Instagram' if r.get('instagram') else ''}: {r['title']}\n  {r['video_url']}")
+        where = "Instagram + Facebook fragmanı" if r.get("social_only") else ch + (" + Instagram" if r.get("instagram") else "")
+        lines.append(f"• {where}: {r['title']}\n  {r['video_url']}")
     if results and results[0].get("thumbs"):
         lines.append("\n🖼 A/B küçük resimler:\n" + "\n".join(results[0]["thumbs"]))
     lines.append("\nYayınlansın mı?")
@@ -377,10 +378,12 @@ def handle_callback(cb, st):
     for r in item["results"]:
         ch = CHANNEL_NAMES.get(r["lang"], r["lang"])
         try:
-            slot = next_slot(r["lang"], st)
+            # uzun video ve fragmanı birlikte hemen çıksın (fragman 'tamamı YouTube'da' diyor); kısa haberler sıradaki saate
+            slot = "" if (r.get("long") or r.get("social_only")) else next_slot(r["lang"], st)
             r["publish_at"] = slot or soon()
             r["published"] = publish(r)
-            out.append(f"• {ch}: {to_tr_time(slot) if slot else 'hemen'}")
+            kind = " (Instagram/Facebook fragmanı)" if r.get("social_only") else ""
+            out.append(f"• {ch}{kind}: {to_tr_time(slot) if slot else 'hemen'}")
         except Exception as e:  # noqa  bir dil hata verse de diğerleri yayınlansın
             log("Yayın hatası:", r["lang"], e)
             failed.append(r)
@@ -869,9 +872,39 @@ def cmd_long(st):
             break
         results.append(res)
     if results:
+        results += long_teasers(results)
         queue_or_publish(results, st, "🎬 Haftalık UZUN analiz videosu\n"
                          "A/B testi: YouTube Studio → video → 'Test ve karşılaştır' → aşağıdaki 3 küçük resmi yükle.")
     save_state(st)
+
+
+def long_teasers(results):
+    """Uzun videodan Instagram/Facebook için dikey fragman: izleyiciyi YouTube'daki tam videoya yönlendirir.
+    Fragmanlar YouTube'a YÜKLENMEZ (social_only); uzun videoyla aynı onayla yayınlanır."""
+    out = []
+    import teaser
+    for r in results:
+        if not r.get("long") or r.get("lang") not in ig_lang_list():
+            continue
+        tag = r["tag"] + "-fragman"
+        d = ROOT / "out" / tag
+        try:
+            d.mkdir(parents=True, exist_ok=True)
+            teaser.make_teaser(ROOT / "out" / r["tag"] / "video.mp4", d / "video.mp4", r["title"], r["lang"])
+            lead = {"tr": "Haftalık analiz", "en": "Weekly deep-dive", "de": "Wochenanalyse"}.get(r["lang"], "")
+            t = {k: r.get(k) for k in ("lang", "hashtags", "tags", "source")}
+            t.update({"title": f"{lead}: {r['title']}"[:150], "description": (r.get("description") or "").split("\n\n")[0],
+                      "long": False, "instagram": True, "social_only": True, "tag": tag,
+                      "video_url": r["video_url"].replace(f"/{r['tag']}/", f"/{tag}/"),
+                      "thumb_url": r["video_url"].replace(f"/{r['tag']}/video.mp4", f"/{tag}/thumb.jpg")})
+            (d / "result.json").write_text(json.dumps(t, ensure_ascii=False, indent=2), encoding="utf-8")
+            (d / "notes.md").write_text(f"Instagram/Facebook fragmanı: {r['title']}", encoding="utf-8")
+            release(tag, d, t["title"])
+            out.append(t)
+            log("Fragman hazır:", tag)
+        except Exception as e:  # noqa  fragman olmazsa uzun video yine onaya gider
+            log("Fragman üretilemedi:", r.get("lang"), e)
+    return out
 
 
 def weekly_reminder(st):
