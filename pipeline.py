@@ -357,6 +357,23 @@ def queue_or_publish(results, st, header):
     return True
 
 
+def remote_pending(gid):
+    """GitHub'daki en güncel durumda bekleyen onay kaydını getirir (yoksa None)."""
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", "main"], check=True, timeout=60)
+        remote = json.loads(subprocess.run(["git", "show", "origin/main:state/state.json"],
+                                           capture_output=True, text=True, check=True).stdout)
+        if gid in remote.get("_removed", []):
+            return None
+        item = remote.get("pending", {}).get(gid)
+        if item:
+            log("Onay kaydı GitHub'daki güncel durumdan alındı:", gid)
+        return item
+    except Exception as e:  # noqa
+        log("Güncel durum okunamadı:", e)
+        return None
+
+
 def handle_callback(cb, st):
     data = cb.get("data") or ""
     chat = ((cb.get("message") or {}).get("chat") or {}).get("id")
@@ -365,7 +382,10 @@ def handle_callback(cb, st):
         return
     action, gid = data.split(":", 1)
     item = st.get("pending", {}).pop(gid, None)
-    st.setdefault("_removed", []).append(gid)
+    if not item and gid not in st.get("_removed", []):
+        item = remote_pending(gid)  # dinleyicinin kopyası eskiyse (yeni video az önce kuyruğa girdi) GitHub'dakine bak
+    if item or gid not in st.get("_removed", []):
+        st.setdefault("_removed", []).append(gid)
     if not item:
         tg_send(chat, "Bu video zaten işlenmiş ya da süresi dolmuş.")
         return
