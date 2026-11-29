@@ -1,5 +1,5 @@
 {
- "tg_offset": 691897507,
+ "tg_offset": 691897508,
  "owner_chat": 1547879966,
  "processed": [
   "yt:si67TZv2Xxg",
@@ -1847,6 +1847,11 @@
     "2026-11-29": {
      "actions_dk": 1
     }
+   },
+   "46251697025-e2e328": {
+    "2026-11-29": {
+     "actions_dk": 17
+    }
    }
   },
   "gunluk": {
@@ -1988,7 +1993,7 @@
     "yayin_de": 2
    },
    "2026-11-29": {
-    "actions_dk": 64,
+    "actions_dk": 81,
     "uretilen": 3,
     "render_sn": 1432.6,
     "render_n": 3,
