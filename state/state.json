@@ -1836,6 +1836,11 @@
     "2026-11-29": {
      "actions_dk": 35
     }
+   },
+   "46251651835-383ee8": {
+    "2026-11-29": {
+     "actions_dk": 1
+    }
    }
   },
   "gunluk": {
@@ -1977,7 +1982,7 @@
     "yayin_de": 2
    },
    "2026-11-29": {
-    "actions_dk": 62,
+    "actions_dk": 63,
     "uretilen": 3,
     "render_sn": 1432.6,
     "render_n": 3,
