@@ -1215,15 +1215,15 @@ def cmd_requeue():
     tags = [r["tag_name"] for r in rel]
     for prefix in sys.argv[2:]:
         results = []
-        for lang in ("tr", "en", "de"):
-            tag = f"{prefix}-{lang}"
+        for tag in [f"{prefix}-{lang}{sfx}" for sfx in ("", "-fragman") for lang in ("tr", "en", "de")]:
             if tag not in tags:
                 continue
+            lang = tag[len(prefix) + 1:][:2]
             d = Path("/tmp") / tag
             d.mkdir(exist_ok=True)
             subprocess.run(["gh", "release", "download", tag, "-p", "result.json", "-D", str(d), "--clobber"], check=True)
             r = json.loads((d / "result.json").read_text(encoding="utf-8"))
-            r["instagram"] = lang in ig_lang_list()
+            r["instagram"] = True if r.get("social_only") else lang in ig_lang_list()
             r["tag"] = tag
             results.append(r)
         if results:
