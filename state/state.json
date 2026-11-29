@@ -1,5 +1,5 @@
 {
- "tg_offset": 691897508,
+ "tg_offset": 691897509,
  "owner_chat": 1547879966,
  "processed": [
   "yt:si67TZv2Xxg",
@@ -329,7 +329,8 @@
    "2026-11-27T20:00:00Z",
    "2026-11-27T23:00:00Z",
    "2026-11-28T17:00:00Z",
-   "2026-11-28T20:00:00Z"
+   "2026-11-28T20:00:00Z",
+   "2026-11-29T20:00:00Z"
   ],
   "de": [
    "2026-11-19T18:30:00Z",
@@ -379,7 +380,8 @@
    "2026-11-28T14:00:00Z",
    "2026-11-28T17:00:00Z",
    "2026-11-28T19:30:00Z",
-   "2026-11-29T07:00:00Z"
+   "2026-11-29T07:00:00Z",
+   "2026-11-29T19:30:00Z"
   ],
   "tr": [
    "2026-11-20T06:30:00Z",
@@ -414,7 +416,8 @@
    "2026-11-27T18:00:00Z",
    "2026-11-28T06:30:00Z",
    "2026-11-28T15:30:00Z",
-   "2026-11-28T18:00:00Z"
+   "2026-11-28T18:00:00Z",
+   "2026-11-30T06:30:00Z"
   ]
  },
  "pending": {
@@ -1477,395 +1480,6 @@
     }
    ],
    "ts": "2026-11-29T10:45:47"
-  },
-  "393c62fdf88e": {
-   "results": [
-    {
-     "title": "Irak'ta Petrol Kaçakçılığı İddiası",
-     "description": "Irak'ta 2008 ile 2025 yılları arasında milyarlarca dolarlık petrolün çalındığı iddia edildi.\nSence bu kaçakçılık ağı tamamen durdurulabilecek mi?\n\n#petrolkaçakçılığı #irak #türkiye #iran #ekonomi",
-     "tags": [
-      "Irak petrol kaçakçılığı",
-      "İran petrol ticareti",
-      "Türkiye akaryakıt fiyatları",
-      "Ortadoğu enerji krizleri",
-      "Kuzey Irak petrolü",
-      "Ketayip Hizbullah",
-      "küresel ekonomi",
-      "sınır güvenliği",
-      "enerji hatları",
-      "petrol vurgunu"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#petrolkaçakçılığı",
-      "#irak",
-      "#türkiye",
-      "#iran",
-      "#ekonomi"
-     ],
-     "lang": "tr",
-     "topic": "alleged massive oil smuggling network between Iraq, Iran and Turkey",
-     "tts": "elevenlabs",
-     "duration": 36.89,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46289990846-tr/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46289990846-tr/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Aliye Zeydi'ye göre Irak'ta 2008 ve 2025 yılları arasında milyarlarca dolarlık petrol çalındı.",
-       "headline": "Milyarlık Vurgun İddiası",
-       "accent": "Vurgun",
-       "search": "oil pipeline",
-       "style": "headline",
-       "countries": [
-        "IRQ"
-       ],
-       "country_names": [
-        "Irak"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Kuzey Irak'taki Talabani ekibi petrolü İran'a, Barzani ekibi ise Türkiye'ye sevk etti.",
-       "headline": "Gizli Sevkiyat",
-       "accent": "Ağ",
-       "search": "oil refinery night",
-       "style": "subtitle",
-       "countries": [
-        "IRQ",
-        "IRN",
-        "TUR"
-       ],
-       "country_names": [
-        "Irak",
-        "İran",
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "İran destekli Ketayip Hizbullah örgütü boru hatlarını sökerek ticareti kontrol altına aldı.",
-       "headline": "Boru Hatları",
-       "accent": "Milisler",
-       "search": "military checkpoint desert",
-       "style": "headline",
-       "countries": [
-        "IRN",
-        "IRQ"
-       ],
-       "country_names": [
-        "İran",
-        "Irak"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Bu devasa kaçakçılık ağı bölgedeki enerji güvenliğini ve küresel piyasaları tehdit ediyor.",
-       "headline": "Büyük Tehdit",
-       "accent": "Güvenlık",
-       "search": "global economy crisis",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Kaçak petrol akışı Türkiye sınırındaki enerji maliyetlerini dalgalandırabilir.",
-       "headline": "Enerji Fiyatları",
-       "accent": "Etki",
-       "search": "gas station sign",
-       "style": "headline",
-       "countries": [
-        "TUR"
-       ],
-       "country_names": [
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Sence bu devasa petrol vurgununun arkasında hangi güç var?",
-       "headline": "Gizli Güç",
-       "accent": "Soru",
-       "search": "question mark digital",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=Jhrq2JbjAbY",
-     "publish_at": "2026-11-29T17:53:04Z",
-     "elevenlabs": {
-      "used": 31534,
-      "limit": 40000,
-      "left": 8466,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 8.466 / 40.000 karakter kaldı (bu video 497 karakter)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46289990846-tr"
-    },
-    {
-     "title": "Iraq Accused of Stealing Billions in Oil 2008-2025",
-     "description": "It is alleged that billions of dollars worth of oil were stolen in Iraq between 2008 and 2025. Do you think this smuggling network can be completely stopped?\n\n#oiltheft #iraq #turkey #iran #economy",
-     "tags": [
-      "Iraq oil smuggling",
-      "Iran oil trade",
-      "Turkey fuel prices",
-      "Middle East energy crises",
-      "Northern Iraq oil",
-      "Kata'ib Hezbollah",
-      "global economy",
-      "border security",
-      "energy corridors",
-      "oil heist"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#oiltheft",
-      "#iraq",
-      "#turkey",
-      "#iran",
-      "#economy"
-     ],
-     "lang": "en",
-     "topic": "alleged massive oil smuggling network between Iraq, Iran and Turkey",
-     "tts": "edge",
-     "duration": 34.27,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46289990846-en/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46289990846-en/thumb.jpg",
-     "scenes": [
-      {
-       "text": "According to Aliye Zeydi, billions of dollars worth of oil were stolen in Iraq between 2008 and 2025.",
-       "headline": "Billion-Dollar Heist Claim",
-       "accent": "Heist",
-       "search": "oil pipeline",
-       "style": "headline",
-       "countries": [
-        "IRQ"
-       ],
-       "country_names": [
-        "Irak"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "The Talabani faction in northern Iraq shipped oil to Iran, while the Barzani faction sent it to Turkey.",
-       "headline": "Covert Shipment",
-       "accent": "Network",
-       "search": "oil refinery night",
-       "style": "subtitle",
-       "countries": [
-        "IRQ",
-        "IRN",
-        "TUR"
-       ],
-       "country_names": [
-        "Irak",
-        "İran",
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Iran-backed Kata'ib Hezbollah seized control of the trade by dismantling pipelines.",
-       "headline": "Pipelines",
-       "accent": "Militias",
-       "search": "military checkpoint desert",
-       "style": "headline",
-       "countries": [
-        "IRN",
-        "IRQ"
-       ],
-       "country_names": [
-        "İran",
-        "Irak"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "This massive smuggling network threatens regional energy security and global markets.",
-       "headline": "Major Threat",
-       "accent": "Security",
-       "search": "global economy crisis",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Smuggled oil flows could destabilize energy costs at Turkey's border.",
-       "headline": "Energy Prices",
-       "accent": "Impact",
-       "search": "gas station sign",
-       "style": "headline",
-       "countries": [
-        "TUR"
-       ],
-       "country_names": [
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Which power lies behind this massive oil heist?",
-       "headline": "Hidden Power",
-       "accent": "Question",
-       "search": "question mark digital",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=Jhrq2JbjAbY",
-     "publish_at": "2026-11-29T17:54:46Z",
-     "elevenlabs": {
-      "used": 31534,
-      "limit": 40000,
-      "left": 8466,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 8.466 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46289990846-en"
-    },
-    {
-     "title": "Irak deckt Milliarden‑Ölraub 2008‑2025 auf",
-     "description": "Es wird behauptet, dass im Irak zwischen 2008 und 2025 Milliarden Dollar an Öl gestohlen wurden.\nKönnen Sie dieses Schmuggelnetz vollständig stoppen?\n\n#Ölschmuggel #Irak #Türkei #Iran #Wirtschaft",
-     "tags": [
-      "Irak‑Ölschmuggel",
-      "Iran‑Ölhandel",
-      "Türkei‑Kraftstoffpreise",
-      "Nahost‑Energiekrisen",
-      "Nordirak‑Öl",
-      "Kata'ib Hezbollah",
-      "globale Wirtschaft",
-      "Grenzsicherheit",
-      "Energielinien",
-      "Ölraub"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#Ölschmuggel",
-      "#Irak",
-      "#Türkei",
-      "#Iran",
-      "#Wirtschaft"
-     ],
-     "lang": "de",
-     "topic": "alleged massive oil smuggling network between Iraq, Iran and Turkey",
-     "tts": "edge",
-     "duration": 30.84,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46289990846-de/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46289990846-de/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Laut Aliye Zeydi wurden im Irak 2008‑2025 Milliarden Dollar Öl gestohlen.",
-       "headline": "Milliarden‑Ölraub‑Vorwurf",
-       "accent": "Raub",
-       "search": "oil pipeline",
-       "style": "headline",
-       "countries": [
-        "IRQ"
-       ],
-       "country_names": [
-        "Irak"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Talabani leitete Öl in den Iran, Barzani in die Türkei.",
-       "headline": "Geheime Lieferungen",
-       "accent": "Netzwerk",
-       "search": "oil refinery night",
-       "style": "subtitle",
-       "countries": [
-        "IRQ",
-        "IRN",
-        "TUR"
-       ],
-       "country_names": [
-        "Irak",
-        "İran",
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Iran‑gestützte Kata'ib Hezbollah übernahm die Pipelines durch Demontage.",
-       "headline": "Pipelines",
-       "accent": "Milizen",
-       "search": "military checkpoint desert",
-       "style": "headline",
-       "countries": [
-        "IRN",
-        "IRQ"
-       ],
-       "country_names": [
-        "İran",
-        "Irak"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Das riesige Schmuggelnetz bedroht regionale Energiesicherheit und globale Märkte.",
-       "headline": "Große Bedrohung",
-       "accent": "Sicherheit",
-       "search": "global economy crisis",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Geschmuggelter Ölfluss lässt türkische Grenz‑Energiekosten schwanken.",
-       "headline": "Energiepreise",
-       "accent": "Auswirkung",
-       "search": "gas station sign",
-       "style": "headline",
-       "countries": [
-        "TUR"
-       ],
-       "country_names": [
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Welche Macht steckt hinter diesem gewaltigen Ölraub?",
-       "headline": "Verborgene Macht",
-       "accent": "Frage",
-       "search": "question mark digital",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=Jhrq2JbjAbY",
-     "publish_at": "2026-11-29T17:56:40Z",
-     "elevenlabs": {
-      "used": 31534,
-      "limit": 40000,
-      "left": 8466,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 8.466 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": false,
-     "tag": "auto-46289990846-de"
-    }
-   ],
-   "ts": "2026-11-29T17:51:43"
   }
  },
  "_removed": [
@@ -1937,7 +1551,8 @@
   "af4455e90ed5",
   "eb35dfa05388",
   "80341f915047",
-  "489d6305e204"
+  "489d6305e204",
+  "393c62fdf88e"
  ],
  "reminded": "2026-11-23",
  "yt_stories": {
@@ -2972,6 +2587,15 @@
      "ceviri_nemotron": 2,
      "ses_kota_yedek": 1
     }
+   },
+   "46289826428-c1ae32": {
+    "2026-11-29": {
+     "actions_dk": 17,
+     "onay": 1,
+     "yayin_tr": 1,
+     "yayin_en": 1,
+     "yayin_de": 1
+    }
    }
   },
   "gunluk": {
@@ -3113,7 +2737,7 @@
     "yayin_de": 2
    },
    "2026-11-29": {
-    "actions_dk": 105,
+    "actions_dk": 122,
     "uretilen": 6,
     "render_sn": 1949.9,
     "render_n": 6,
@@ -3125,7 +2749,11 @@
     "ses_kota_yedek": 2,
     "sure_dolan": 1,
     "prov:openrouter_nemotron:ok": 2,
-    "ceviri_nemotron": 2
+    "ceviri_nemotron": 2,
+    "onay": 1,
+    "yayin_tr": 1,
+    "yayin_en": 1,
+    "yayin_de": 1
    }
   }
  }
