@@ -1,5 +1,5 @@
 {
- "tg_offset": 691897510,
+ "tg_offset": 691897511,
  "owner_chat": 1547879966,
  "processed": [
   "yt:si67TZv2Xxg",
@@ -335,7 +335,8 @@
    "2026-11-27T23:00:00Z",
    "2026-11-28T17:00:00Z",
    "2026-11-28T20:00:00Z",
-   "2026-11-29T20:00:00Z"
+   "2026-11-29T20:00:00Z",
+   "2026-11-30T13:00:00Z"
   ],
   "de": [
    "2026-11-19T18:30:00Z",
@@ -386,7 +387,8 @@
    "2026-11-28T17:00:00Z",
    "2026-11-28T19:30:00Z",
    "2026-11-29T07:00:00Z",
-   "2026-11-29T19:30:00Z"
+   "2026-11-29T19:30:00Z",
+   "2026-11-30T11:00:00Z"
   ],
   "tr": [
    "2026-11-20T06:30:00Z",
@@ -422,406 +424,11 @@
    "2026-11-28T06:30:00Z",
    "2026-11-28T15:30:00Z",
    "2026-11-28T18:00:00Z",
-   "2026-11-30T06:30:00Z"
+   "2026-11-30T06:30:00Z",
+   "2026-11-30T12:30:00Z"
   ]
  },
- "pending": {
-  "2af1e274cc83": {
-   "results": [
-    {
-     "title": "ABD İngiltere'ye Ait 6 F-35 Savaş Uçağını Üsten Geri Çevirdi",
-     "description": "ABD İngiltere'ye ait 6 F-35 savaş uçağını Amerikan üssünden püskürterek müttefikler arasında yeni bir askeri gerilim başlattı.\nSizce iki ülke arasındaki bu askeri kriz daha da büyür mü?\n\n#F35 #İngiltere #ABD #AskeriHaberler #Jeopolitik",
-     "tags": [
-      "İngiltere",
-      "ABD",
-      "F-35",
-      "savaş uçağı",
-      "askeri kriz",
-      "NATO",
-      "savunma sanayii",
-      "askeri üs",
-      "jeopolitik",
-      "uluslararası ilişkiler"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#F35",
-      "#İngiltere",
-      "#ABD",
-      "#AskeriHaberler",
-      "#Jeopolitik"
-     ],
-     "lang": "tr",
-     "topic": "US Military Repels British F-35 Fighter Jets",
-     "tts": "elevenlabs",
-     "duration": 37.49,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46382612856-tr/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46382612856-tr/thumb.jpg",
-     "scenes": [
-      {
-       "text": "İngiltere'ye ait altı F-35 savaş uçağı Amerikan askeri üssünden geri çevrildi.",
-       "headline": "6 F-35",
-       "accent": "Kriz",
-       "search": "fighter jet landing",
-       "style": "headline",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "İki müttefik ülke arasında yaşanan bu olay askeri ilişkilerde gerilime yol açtı.",
-       "headline": "Askeri Gerilim",
-       "accent": "Üste",
-       "search": "military base runway",
-       "style": "subtitle",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "İngiliz jetlerinin püskürtülmesi ortaklar arasındaki operasyonel uyumsuzluğu gözler önüne seriyor.",
-       "headline": "Uyumsuzluk",
-       "accent": "Derin",
-       "search": "military pilots jet",
-       "style": "headline",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Stratejik ortaklar arasındaki bu çatlak küresel güvenlik dengelerini doğrudan etkileyebilir.",
-       "headline": "Küresel Etki",
-       "accent": "Dengeler",
-       "search": "world map military",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Bölgedeki askeri hareketlilik savunma harcamalarını artırarak küresel güvenlik maliyetlerini yükseltebilir.",
-       "headline": "Savunma Maliyeti",
-       "accent": "Yüksek",
-       "search": "radar screen surveillance",
-       "style": "headline",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Sizce İngiltere ve ABD arasındaki bu anlaşmazlık tırmanır mı?",
-       "headline": "İttifak Çatlıyor",
-       "accent": "Gelecek",
-       "search": "flags united states uk",
-       "style": "subtitle",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=Jhrq2JbjAbY",
-     "publish_at": "2026-11-30T08:39:39Z",
-     "elevenlabs": {
-      "used": 31534,
-      "limit": 40000,
-      "left": 8466,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 8.466 / 40.000 karakter kaldı (bu video 516 karakter)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46382612856-tr"
-    },
-    {
-     "title": "US Turns Back 6 UK F-35s from Base",
-     "description": "The US turned back six UK F-35 fighter jets from an American base, sparking a new military tension between allies. Do you think this military crisis between the two countries will escalate further?\n\n#F35 #UK #US #MilitaryNews #Geopolitics",
-     "tags": [
-      "UK",
-      "US",
-      "F-35",
-      "fighter jet",
-      "military crisis",
-      "NATO",
-      "defense industry",
-      "military base",
-      "geopolitics",
-      "international relations"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#F35",
-      "#UK",
-      "#US",
-      "#MilitaryNews",
-      "#Geopolitics"
-     ],
-     "lang": "en",
-     "topic": "US Military Repels British F-35 Fighter Jets",
-     "tts": "edge",
-     "duration": 27.28,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46382612856-en/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46382612856-en/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Six UK F-35s were turned back from a US base.",
-       "headline": "6 F-35s",
-       "accent": "Crisis",
-       "search": "fighter jet landing",
-       "style": "headline",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "The incident fuels military tension between the two allies.",
-       "headline": "Military Tension",
-       "accent": "Base",
-       "search": "military base runway",
-       "style": "subtitle",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "The rejection exposes operational discord among partners.",
-       "headline": "Discord",
-       "accent": "Deep",
-       "search": "military pilots jet",
-       "style": "headline",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "The rift could shift global security balances.",
-       "headline": "Global Impact",
-       "accent": "Balances",
-       "search": "world map military",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Regional military activity may raise defense spending and global security costs.",
-       "headline": "Defense Cost",
-       "accent": "High",
-       "search": "radar screen surveillance",
-       "style": "headline",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Will the dispute between the UK and US escalate?",
-       "headline": "Alliance Strains",
-       "accent": "Future",
-       "search": "flags united states uk",
-       "style": "subtitle",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=Jhrq2JbjAbY",
-     "publish_at": "2026-11-30T08:40:54Z",
-     "elevenlabs": {
-      "used": 31740,
-      "limit": 40000,
-      "left": 8260,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 8.260 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46382612856-en"
-    },
-    {
-     "title": "USA weisen 6 britische F-35 von US-Stützpunkt zurück",
-     "description": "Die USA wiesen sechs britische F-35-Kampfjets von einem US-Stützpunkt ab und lösten damit eine neue militärische Spannung zwischen den Verbündeten aus. Glauben Sie, dass sich diese militärische Krise zwischen den beiden Ländern weiter zuspitzt?\n\n#F35 #Großbritannien #USA #Militärnachrichten #Geopolitik",
-     "tags": [
-      "Großbritannien",
-      "USA",
-      "F-35",
-      "Kampfjet",
-      "militärische Krise",
-      "NATO",
-      "Rüstungsindustrie",
-      "Militärstützpunkt",
-      "Geopolitik",
-      "internationale Beziehungen"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#F35",
-      "#Großbritannien",
-      "#USA",
-      "#Militärnachrichten",
-      "#Geopolitik"
-     ],
-     "lang": "de",
-     "topic": "US Military Repels British F-35 Fighter Jets",
-     "tts": "edge",
-     "duration": 35.06,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46382612856-de/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46382612856-de/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Sechs britische F-35 wurden von einem US-Stützpunkt zurückgewiesen.",
-       "headline": "6 F-35",
-       "accent": "Krise",
-       "search": "fighter jet landing",
-       "style": "headline",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Der Vorfall löste Spannungen zwischen den beiden Verbündeten aus.",
-       "headline": "Militärische Spannung",
-       "accent": "Stützpunkt",
-       "search": "military base runway",
-       "style": "subtitle",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Die Abweisung der britischen Jets offenbart operative Unstimmigkeiten unter den Partnern.",
-       "headline": "Unstimmigkeit",
-       "accent": "Tief",
-       "search": "military pilots jet",
-       "style": "headline",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Der Riss zwischen strategischen Partnern kann globale Sicherheitsgleichgewichte direkt beeinflussen.",
-       "headline": "Globale Auswirkungen",
-       "accent": "Gleichgewichte",
-       "search": "world map military",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Erhöhte Militärbewegungen in der Region könnten Verteidigungsausgaben und globale Sicherheitskosten steigen lassen.",
-       "headline": "Verteidigungskosten",
-       "accent": "Hoch",
-       "search": "radar screen surveillance",
-       "style": "headline",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Glauben Sie, dass der Streit zwischen Großbritannien und den USA eskaliert?",
-       "headline": "Bündnis kracht",
-       "accent": "Zukunft",
-       "search": "flags united states uk",
-       "style": "subtitle",
-       "countries": [
-        "GBR",
-        "USA"
-       ],
-       "country_names": [
-        "İngiltere",
-        "ABD"
-       ],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=Jhrq2JbjAbY",
-     "publish_at": "2026-11-30T08:42:19Z",
-     "elevenlabs": {
-      "used": 31740,
-      "limit": 40000,
-      "left": 8260,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 8.260 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": false,
-     "tag": "auto-46382612856-de"
-    }
-   ],
-   "ts": "2026-11-30T08:37:22"
-  }
- },
+ "pending": {},
  "_removed": [
   "32fa0d1d693a",
   "af6ed91f3a79",
@@ -893,7 +500,8 @@
   "80341f915047",
   "489d6305e204",
   "393c62fdf88e",
-  "f56b077138ce"
+  "f56b077138ce",
+  "2af1e274cc83"
  ],
  "reminded": "2026-11-30",
  "yt_stories": {
@@ -1860,6 +1468,15 @@
      "ses_kota_yedek": 1,
      "actions_dk": 5
     }
+   },
+   "46395867401-5bdad3": {
+    "2026-11-30": {
+     "actions_dk": 2,
+     "onay": 1,
+     "yayin_tr": 1,
+     "yayin_en": 1,
+     "yayin_de": 1
+    }
    }
   },
   "gunluk": {
@@ -2003,7 +1620,11 @@
     "llm_cagri": 3,
     "ceviri_nemotron": 2,
     "ses_kota_yedek": 1,
-    "actions_dk": 5
+    "actions_dk": 7,
+    "onay": 1,
+    "yayin_tr": 1,
+    "yayin_en": 1,
+    "yayin_de": 1
    }
   }
  }
