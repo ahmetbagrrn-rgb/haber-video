@@ -858,100 +858,6 @@
  },
  "metrics": {
   "runs": {
-   "45138206678-62027d": {
-    "2026-11-23": {
-     "uretilen": 3,
-     "render_sn": 315.4,
-     "render_n": 3,
-     "prov:gemini:ok": 2,
-     "prov:gemini_1:ok": 2,
-     "prov:openrouter_nemotron:ok": 1,
-     "prov:openrouter_nemotron:hata": 1,
-     "prov:make_metin:hata": 1,
-     "ses:edge": 2,
-     "ses:elevenlabs": 1,
-     "llm_cagri": 4,
-     "ceviri_nemotron": 1,
-     "llm_tamamen_basarisiz": 1,
-     "ceviri_yedek": 1,
-     "actions_dk": 7
-    }
-   },
-   "45138916931-94c920": {
-    "2026-11-23": {
-     "actions_dk": 25
-    }
-   },
-   "45157451668-b74bd6": {
-    "2026-11-23": {
-     "uretilen": 3,
-     "render_sn": 192.3,
-     "render_n": 3,
-     "prov:gemini:ok": 1,
-     "prov:gemini_1:ok": 1,
-     "prov:openrouter_nemotron:ok": 2,
-     "ses:edge": 2,
-     "ses:elevenlabs": 1,
-     "llm_cagri": 3,
-     "ceviri_nemotron": 2,
-     "actions_dk": 5
-    }
-   },
-   "45167331935-82f4f2": {
-    "2026-11-23": {
-     "actions_dk": 48,
-     "onay": 1,
-     "yayin_tr": 1,
-     "yayin_en": 1,
-     "yayin_de": 1,
-     "prov:gemini:ok": 1,
-     "prov:gemini_1:ok": 1,
-     "prov:edge_tts:hata": 1,
-     "llm_cagri": 1
-    }
-   },
-   "45181540353-d59112": {
-    "2026-11-23": {
-     "uretilen": 3,
-     "render_sn": 442.1,
-     "render_n": 3,
-     "prov:gemini_1:ok": 1,
-     "prov:gemini_1:hata": 1,
-     "prov:gemini:ok": 2,
-     "prov:gemini_2:hata": 1,
-     "prov:openrouter_nemotron:ok": 3,
-     "prov:openrouter_nemotron:yedek": 1,
-     "ses:edge": 2,
-     "ses:elevenlabs": 1,
-     "llm_cagri": 4,
-     "llm_yedek": 1,
-     "ceviri_nemotron": 2,
-     "actions_dk": 13
-    }
-   },
-   "45207148392-9ec4c0": {
-    "2026-11-23": {
-     "actions_dk": 1
-    }
-   },
-   "45231063351-532e56": {
-    "2026-11-23": {
-     "uretilen": 3,
-     "render_sn": 282.6,
-     "render_n": 3,
-     "prov:gemini:ok": 1,
-     "prov:gemini_1:hata": 1,
-     "prov:gemini_2:ok": 1,
-     "prov:gemini_2:yedek": 1,
-     "prov:openrouter_nemotron:ok": 2,
-     "ses:edge": 2,
-     "ses:elevenlabs": 1,
-     "llm_cagri": 3,
-     "llm_yedek": 1,
-     "ceviri_nemotron": 2,
-     "actions_dk": 7
-    }
-   },
    "45308484067-1ea73b": {
     "2026-11-24": {
      "actions_dk": 24,
@@ -1539,34 +1445,6 @@
    }
   },
   "gunluk": {
-   "2026-11-23": {
-    "uretilen": 12,
-    "render_sn": 1232.4,
-    "render_n": 12,
-    "prov:gemini:ok": 7,
-    "prov:gemini_1:ok": 5,
-    "prov:openrouter_nemotron:ok": 8,
-    "prov:openrouter_nemotron:hata": 1,
-    "prov:make_metin:hata": 1,
-    "ses:edge": 8,
-    "ses:elevenlabs": 4,
-    "llm_cagri": 15,
-    "ceviri_nemotron": 7,
-    "llm_tamamen_basarisiz": 1,
-    "ceviri_yedek": 1,
-    "actions_dk": 106,
-    "onay": 1,
-    "yayin_tr": 1,
-    "yayin_en": 1,
-    "yayin_de": 1,
-    "prov:edge_tts:hata": 1,
-    "prov:gemini_1:hata": 2,
-    "prov:gemini_2:hata": 1,
-    "prov:openrouter_nemotron:yedek": 1,
-    "llm_yedek": 2,
-    "prov:gemini_2:ok": 1,
-    "prov:gemini_2:yedek": 1
-   },
    "2026-11-24": {
     "actions_dk": 115,
     "onay": 5,
