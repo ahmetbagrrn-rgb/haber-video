@@ -1872,6 +1872,11 @@
      "ses_kota_yedek": 1,
      "actions_dk": 7
     }
+   },
+   "46425758253-c3d65c": {
+    "2026-11-30": {
+     "actions_dk": 1
+    }
    }
   },
   "gunluk": {
@@ -2015,7 +2020,7 @@
     "llm_cagri": 6,
     "ceviri_nemotron": 4,
     "ses_kota_yedek": 2,
-    "actions_dk": 14,
+    "actions_dk": 15,
     "onay": 1,
     "yayin_tr": 1,
     "yayin_en": 1,
