@@ -31,7 +31,8 @@
   "news:https://www.bbc.co.uk/news/articles/cqlymky8kpzjo?at_medium=RSS&at_campaign=rss",
   "yt:gDigPbCNzMA",
   "yt:cllKkPs4_-w",
-  "yt:Jhrq2JbjAbY"
+  "yt:Jhrq2JbjAbY",
+  "yt:eno6AIgkeak"
  ],
  "topics": [
   {
@@ -307,12 +308,17 @@
    "topic": "Iran threatens US regional AI and data centers",
    "ts": "2026-12-01T11:51:30",
    "summary": "İran ABD'nin Yapay Zeka Merkezlerini Vurmakla Tehdit Etti. İran'a göre, olası bir ABD saldırısında bölgedeki Amerikan yapay zeka ve veri merkezleri vurularak ABD ekonomisi sıkıntıya sokulacak. Gerilim tırmanırken Hürmüz'de üç tanker patladı, ABD bir gemiyi vurdu ve İran ilk kez insansız denizaltı aracı kullandı. İran'ın açıklamasına göre, Amerikan veri altyapısı hedef alınarak Washington ekonomisinin sıkıntıya sokulması planlanıyor. Bu hamle, küresel çatışmaların artık veri ağlarına ve teknolojiye sıçradığını gösteriyor. Bölgedeki gelişmeler Türkiye'deki akaryakıt fiyatları ve dijital hizmetler açısından risk oluşturabilir. Sence İran, ABD'nin teknoloji üslerini gerçekten vurabilir mi?"
+  },
+  {
+   "topic": "Poland bypasses NATO Article 5 for Baltic defense",
+   "ts": "2026-12-01T14:11:19",
+   "summary": "Polonya Baltık Ülkeleri İçin NATO'yu Beklemeyecek. Polonya yönetimi Baltık ülkelerine yapılacak saldırıda NATO kararını beklemeyeceğini duyurdu. Varşova yönetimi bölgeye doğrudan askeri birlik göndereceğini resmi olarak açıkladı. Jeffrey Sachs'a göre Amerika Birleşik Devletleri'nin dünyayı koruyacak gücü kalmadı. Bu hamle müttefiklerin Washington'a olan güvenlik bağımlılığını ciddi şekilde sorgulatıyor. Avrupa'daki bu güvenlik değişimi Türkiye'nin batı sınırındaki savunma dengelerini de etkileyebilir. Sence Avrupa ülkeleri güvenlikleri için tamamen kendi ordularına mı güvenmeli?"
   }
  ],
  "daily": {
   "2026-11-29": 1,
   "2026-11-30": 2,
-  "2026-12-01": 2
+  "2026-12-01": 3
  },
  "scheduled": {
   "en": [
@@ -847,6 +853,377 @@
     }
    ],
    "ts": "2026-12-01T11:51:30"
+  },
+  "27e2835d108a": {
+   "results": [
+    {
+     "title": "Polonya Baltık Ülkeleri İçin NATO'yu Beklemeyecek",
+     "description": "Polonya Baltık ülkelerine olası bir saldırıda doğrudan asker göndereceğini açıkladı. Sence bu karar bölgesel savaşı tetikler mi?\n\n#Polonya #NATO #Baltık #AskeriGüvenlik #Jeopolitik",
+     "tags": [
+      "Polonya",
+      "NATO",
+      "Baltık",
+      "ABD",
+      "Jeffrey Sachs",
+      "askeri güvenlik",
+      "Avrupa savunması",
+      "jeopolitik",
+      "savaş",
+      "uluslararası ilişkiler"
+     ],
+     "long": false,
+     "thumbs": [],
+     "hashtags": [
+      "#Polonya",
+      "#NATO",
+      "#Baltık",
+      "#AskeriGüvenlik",
+      "#Jeopolitik"
+     ],
+     "lang": "tr",
+     "topic": "Poland bypasses NATO Article 5 for Baltic defense",
+     "tts": "elevenlabs",
+     "duration": 36.15,
+     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46662868687-tr/video.mp4",
+     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46662868687-tr/thumb.jpg",
+     "scenes": [
+      {
+       "text": "Polonya yönetimi Baltık ülkelerine yapılacak saldırıda NATO kararını beklemeyeceğini duyurdu.",
+       "headline": "NATO'yu Beklemiyor",
+       "accent": "Karar",
+       "search": "military soldiers marching",
+       "style": "headline",
+       "countries": [
+        "POL"
+       ],
+       "country_names": [
+        "Polonya"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Varşova yönetimi bölgeye doğrudan askeri birlik göndereceğini resmi olarak açıkladı.",
+       "headline": "Doğrudan Asker",
+       "accent": "Sevkıyat",
+       "search": "military convoy road",
+       "style": "subtitle",
+       "countries": [
+        "POL"
+       ],
+       "country_names": [
+        "Polonya"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Jeffrey Sachs'a göre Amerika Birleşik Devletleri'nin dünyayı koruyacak gücü kalmadı.",
+       "headline": "ABD Gücü",
+       "accent": "Eleştiri",
+       "search": "usa flag waving",
+       "style": "headline",
+       "countries": [
+        "USA"
+       ],
+       "country_names": [
+        "Amerika Birleşik Devletleri"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Bu hamle müttefiklerin Washington'a olan güvenlik bağımlılığını ciddi şekilde sorgulatıyor.",
+       "headline": "Güven Krizi",
+       "accent": "Analiz",
+       "search": "globe map dark",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Avrupa'daki bu güvenlik değişimi Türkiye'nin batı sınırındaki savunma dengelerini de etkileyebilir.",
+       "headline": "Bölgesel Etki",
+       "accent": "Türkiye",
+       "search": "border checkpoint security",
+       "style": "headline",
+       "countries": [
+        "TUR"
+       ],
+       "country_names": [
+        "Türkiye"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Sence Avrupa ülkeleri güvenlikleri için tamamen kendi ordularına mı güvenmeli?",
+       "headline": "Yeni Ordu",
+       "accent": "Soru",
+       "search": "military defense command",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      }
+     ],
+     "chat_id": null,
+     "source": "https://www.youtube.com/watch?v=eno6AIgkeak",
+     "publish_at": "2026-12-01T14:11:19Z",
+     "elevenlabs": {
+      "used": 32629,
+      "limit": 40000,
+      "left": 7371,
+      "reset_unix": 1797163511
+     },
+     "quota_text": "ElevenLabs: 7.371 / 40.000 karakter kaldı (bu video 529 karakter)",
+     "test": false,
+     "instagram": true,
+     "tag": "auto-46662868687-tr"
+    },
+    {
+     "title": "Poland Bypasses NATO to Send Troops to the Baltics",
+     "description": "Poland announced it would send troops directly to the Baltic states in case of an attack. Do you think this decision could trigger a regional war?\n\n#Poland #NATO #Baltic #MilitarySecurity #Geopolitics",
+     "tags": [
+      "Poland",
+      "NATO",
+      "Baltic",
+      "USA",
+      "Jeffrey Sachs",
+      "military security",
+      "European defense",
+      "geopolitics",
+      "war",
+      "international relations"
+     ],
+     "long": false,
+     "thumbs": [],
+     "hashtags": [
+      "#Poland",
+      "#NATO",
+      "#Baltic",
+      "#MilitarySecurity",
+      "#Geopolitics"
+     ],
+     "lang": "en",
+     "topic": "Poland bypasses NATO Article 5 for Baltic defense",
+     "tts": "edge",
+     "duration": 33.16,
+     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46662868687-en/video.mp4",
+     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46662868687-en/thumb.jpg",
+     "scenes": [
+      {
+       "text": "Poland's government announced it will not wait for a NATO decision if the Baltic states are attacked.",
+       "headline": "Not Waiting for NATO",
+       "accent": "Decision",
+       "search": "military soldiers marching",
+       "style": "headline",
+       "countries": [
+        "POL"
+       ],
+       "country_names": [
+        "Polonya"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Warsaw officially declared it will deploy military units directly to the region.",
+       "headline": "Direct Troop Deployment",
+       "accent": "Deployment",
+       "search": "military convoy road",
+       "style": "subtitle",
+       "countries": [
+        "POL"
+       ],
+       "country_names": [
+        "Polonya"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Jeffrey Sachs says the United States no longer has the power to protect the world.",
+       "headline": "US Power",
+       "accent": "Criticism",
+       "search": "usa flag waving",
+       "style": "headline",
+       "countries": [
+        "USA"
+       ],
+       "country_names": [
+        "Amerika Birleşik Devletleri"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "This move seriously questions allies' security dependence on Washington.",
+       "headline": "Trust Crisis",
+       "accent": "Analysis",
+       "search": "globe map dark",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "This European security shift could also affect Turkey's defense balance on its western border.",
+       "headline": "Regional Impact",
+       "accent": "Turkey",
+       "search": "border checkpoint security",
+       "style": "headline",
+       "countries": [
+        "TUR"
+       ],
+       "country_names": [
+        "Türkiye"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Should European countries rely entirely on their own armies for security?",
+       "headline": "New Army",
+       "accent": "Question",
+       "search": "military defense command",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      }
+     ],
+     "chat_id": null,
+     "source": "https://www.youtube.com/watch?v=eno6AIgkeak",
+     "publish_at": "2026-12-01T14:14:09Z",
+     "elevenlabs": {
+      "used": 32629,
+      "limit": 40000,
+      "left": 7371,
+      "reset_unix": 1797163511
+     },
+     "quota_text": "ElevenLabs: 7.371 / 40.000 karakter kaldı (bu video ücretsiz ses)",
+     "test": false,
+     "instagram": true,
+     "tag": "auto-46662868687-en"
+    },
+    {
+     "title": "Polen entsendet Truppen in die baltischen Staaten ohne NATO",
+     "description": "Polen kündigt an, im Falle eines Angriffs auf die baltischen Staaten direkt Truppen zu entsenden. Glauben Sie, dass diese Entscheidung einen regionalen Krieg auslöst?\n\n#Polen #NATO #Baltikum #MilitärischeSicherheit #Geopolitik",
+     "tags": [
+      "Polen",
+      "NATO",
+      "Baltikum",
+      "USA",
+      "Jeffrey Sachs",
+      "militärische Sicherheit",
+      "europäische Verteidigung",
+      "Geopolitik",
+      "Krieg",
+      "internationale Beziehungen"
+     ],
+     "long": false,
+     "thumbs": [],
+     "hashtags": [
+      "#Polen",
+      "#NATO",
+      "#Baltikum",
+      "#MilitärischeSicherheit",
+      "#Geopolitik"
+     ],
+     "lang": "de",
+     "topic": "Poland bypasses NATO Article 5 for Baltic defense",
+     "tts": "edge",
+     "duration": 36.26,
+     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46662868687-de/video.mp4",
+     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46662868687-de/thumb.jpg",
+     "scenes": [
+      {
+       "text": "Polens Regierung verkündet, im Falle eines Angriffs auf die baltischen Staaten nicht auf eine NATO-Entscheidung zu warten.",
+       "headline": "Kein Warten auf NATO",
+       "accent": "Entscheidung",
+       "search": "military soldiers marching",
+       "style": "headline",
+       "countries": [
+        "POL"
+       ],
+       "country_names": [
+        "Polonya"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Warschau erklärt offiziell, direkt militärische Einheiten in die Region zu entsenden.",
+       "headline": "Direkte Truppenentsendung",
+       "accent": "Entsendung",
+       "search": "military convoy road",
+       "style": "subtitle",
+       "countries": [
+        "POL"
+       ],
+       "country_names": [
+        "Polonya"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Jeffrey Sachs meint, den USA fehle die Kraft, die Welt zu schützen.",
+       "headline": "US-Macht",
+       "accent": "Kritik",
+       "search": "usa flag waving",
+       "style": "headline",
+       "countries": [
+        "USA"
+       ],
+       "country_names": [
+        "Amerika Birleşik Devletleri"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Der Schritt stellt das Vertrauen der Verbündeten in Washington infrage.",
+       "headline": "Vertrauenskrise",
+       "accent": "Analyse",
+       "search": "globe map dark",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Die Sicherheitsverschiebung in Europa könnte auch die Verteidigungsbalance an der türkischen Westgrenze beeinflussen.",
+       "headline": "Regionale Auswirkungen",
+       "accent": "Türkei",
+       "search": "border checkpoint security",
+       "style": "headline",
+       "countries": [
+        "TUR"
+       ],
+       "country_names": [
+        "Türkiye"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Sollen europäische Länder ihre Sicherheit vollständig auf eigene Armeen stützen?",
+       "headline": "Neue Armee",
+       "accent": "Frage",
+       "search": "military defense command",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      }
+     ],
+     "chat_id": null,
+     "source": "https://www.youtube.com/watch?v=eno6AIgkeak",
+     "publish_at": "2026-12-01T14:16:16Z",
+     "elevenlabs": {
+      "used": 32629,
+      "limit": 40000,
+      "left": 7371,
+      "reset_unix": 1797163511
+     },
+     "quota_text": "ElevenLabs: 7.371 / 40.000 karakter kaldı (bu video ücretsiz ses)",
+     "test": false,
+     "instagram": false,
+     "tag": "auto-46662868687-de"
+    }
+   ],
+   "ts": "2026-12-01T14:11:19"
   }
  },
  "_removed": [
@@ -1304,7 +1681,8 @@
    ],
    "used": [
     0,
-    1
+    1,
+    2
    ]
   }
  },
@@ -1903,6 +2281,22 @@
      "ceviri_nemotron": 1,
      "actions_dk": 11
     }
+   },
+   "46662868687-69398a": {
+    "2026-12-01": {
+     "uretilen": 3,
+     "render_sn": 314.4,
+     "render_n": 3,
+     "prov:gemini:ok": 1,
+     "prov:gemini_1:ok": 1,
+     "prov:openrouter_nemotron:ok": 2,
+     "ses:elevenlabs": 1,
+     "ses:edge": 2,
+     "llm_cagri": 3,
+     "ceviri_nemotron": 2,
+     "ses_kota_yedek": 1,
+     "actions_dk": 9
+    }
    }
   },
   "gunluk": {
@@ -2032,26 +2426,26 @@
     "yayin_de": 1
    },
    "2026-12-01": {
-    "actions_dk": 103,
+    "actions_dk": 112,
     "onay": 2,
     "yayin_tr": 2,
     "yayin_en": 2,
     "yayin_de": 2,
-    "uretilen": 6,
-    "render_sn": 854.6,
-    "render_n": 6,
-    "prov:gemini:ok": 3,
+    "uretilen": 9,
+    "render_sn": 1169.0,
+    "render_n": 9,
+    "prov:gemini:ok": 4,
     "prov:gemini_1:hata": 1,
     "prov:gemini_2:ok": 1,
     "prov:gemini_2:yedek": 1,
-    "prov:openrouter_nemotron:ok": 3,
-    "ses:elevenlabs": 2,
-    "ses:edge": 4,
-    "llm_cagri": 7,
+    "prov:openrouter_nemotron:ok": 5,
+    "ses:elevenlabs": 3,
+    "ses:edge": 6,
+    "llm_cagri": 10,
     "llm_yedek": 1,
-    "ceviri_nemotron": 3,
-    "ses_kota_yedek": 2,
-    "prov:gemini_1:ok": 2,
+    "ceviri_nemotron": 5,
+    "ses_kota_yedek": 3,
+    "prov:gemini_1:ok": 3,
     "prov:openrouter_nemotron:hata": 1,
     "prov:make_metin:hata": 1,
     "llm_tamamen_basarisiz": 1,
