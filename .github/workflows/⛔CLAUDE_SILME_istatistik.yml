@@ -1,8 +1,6 @@
 name: Gunluk istatistik (Claude)
 
 on:
-  schedule:
-    - cron: "0 6 * * *"   # her gun 09:00 TSI
   workflow_dispatch:
 
 jobs:
