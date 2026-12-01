@@ -1,5 +1,5 @@
 {
- "tg_offset": 691897511,
+ "tg_offset": 691897512,
  "owner_chat": 1547879966,
  "processed": [
   "yt:si67TZv2Xxg",
@@ -342,7 +342,8 @@
    "2026-11-28T17:00:00Z",
    "2026-11-28T20:00:00Z",
    "2026-11-29T20:00:00Z",
-   "2026-11-30T13:00:00Z"
+   "2026-11-30T13:00:00Z",
+   "2026-12-01T13:00:00Z"
   ],
   "de": [
    "2026-11-19T18:30:00Z",
@@ -394,7 +395,8 @@
    "2026-11-28T19:30:00Z",
    "2026-11-29T07:00:00Z",
    "2026-11-29T19:30:00Z",
-   "2026-11-30T11:00:00Z"
+   "2026-11-30T11:00:00Z",
+   "2026-12-01T07:00:00Z"
   ],
   "tr": [
    "2026-11-20T06:30:00Z",
@@ -431,382 +433,11 @@
    "2026-11-28T15:30:00Z",
    "2026-11-28T18:00:00Z",
    "2026-11-30T06:30:00Z",
-   "2026-11-30T12:30:00Z"
+   "2026-11-30T12:30:00Z",
+   "2026-12-01T06:30:00Z"
   ]
  },
- "pending": {
-  "b4f8107a5aff": {
-   "results": [
-    {
-     "title": "Kuzey Kore Rusya'ya Verilen Tüm Askeri Yardımı Kesti",
-     "description": "Kuzey Kore, Rusya'nın Güney Kore adımları nedeniyle askeri yardımları ve asker sevkiyatını tamamen durdurdu.\nSizce bu karar Ukrayna savaşının seyrini nasıl etkiler?\n\n#KuzeyKore #Rusya #UkraynaSavaşı #Jeopolitik #SonDakika",
-     "tags": [
-      "Kuzey Kore",
-      "Rusya",
-      "Kim Jong Un",
-      "Putin",
-      "Ukrayna savaşı",
-      "Güney Kore",
-      "askeri yardım",
-      "dış politika",
-      "jeopolitik",
-      "son dakika haberleri"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#KuzeyKore",
-      "#Rusya",
-      "#UkraynaSavaşı",
-      "#Jeopolitik",
-      "#SonDakika"
-     ],
-     "lang": "tr",
-     "topic": "North Korea stops military aid to Russia",
-     "tts": "elevenlabs",
-     "duration": 35.71,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46402932062-tr/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46402932062-tr/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Kuzey Kore, Rusya'ya verdiği tüm askeri yardımları durdurdu ve artık asker göndermeyeceğini duyurdu.",
-       "headline": "Yardım Kesildi",
-       "accent": "Şok",
-       "search": "north korea military",
-       "style": "headline",
-       "countries": [
-        "PRK",
-        "RUS"
-       ],
-       "country_names": [
-        "Kuzey Kore",
-        "Rusya"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Alınan bu radikal kararın arkasında Moskova'nın Güney Kore ile ilişkileri geliştirme isteği yatıyor.",
-       "headline": "Moskova Hamlesi",
-       "accent": "Kriz",
-       "search": "diplomacy meeting",
-       "style": "subtitle",
-       "countries": [
-        "RUS",
-        "KOR"
-       ],
-       "country_names": [
-        "Rusya",
-        "Güney Kore"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Rusya Dışişleri Bakan Yardımcısının Seul hamlesi, konuşmacıya göre iki ülke arasındaki ilişkilerde önemli bir dönüm noktası oluşturdu.",
-       "headline": "Tarihi Kırılma",
-       "accent": "Anlaşma",
-       "search": "seoul city night",
-       "style": "headline",
-       "countries": [
-        "RUS",
-        "KOR",
-        "PRK"
-       ],
-       "country_names": [
-        "Rusya",
-        "Güney Kore",
-        "Kuzey Kore"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Bu kararla birlikte Moskova yönetimi, Kuzey Kore'den sağlanan askeri ve lojistik desteği kaybetmiş oldu.",
-       "headline": "Lojistik Darbe",
-       "accent": "Strateji",
-       "search": "military ammunition warehouse",
-       "style": "subtitle",
-       "countries": [
-        "RUS",
-        "UKR"
-       ],
-       "country_names": [
-        "Rusya",
-        "Ukrayna"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Sizce Kuzey Kore’nin bu kararı cephedeki dengeleri tamamen değiştirir mi?",
-       "headline": "Sizce Nasıl",
-       "accent": "Yorumlar",
-       "search": "world map globe",
-       "style": "headline",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=Jhrq2JbjAbY",
-     "publish_at": "2026-11-30T10:55:06Z",
-     "elevenlabs": {
-      "used": 31945,
-      "limit": 40000,
-      "left": 8055,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 8.055 / 40.000 karakter kaldı (bu video 511 karakter)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46402932062-tr"
-    },
-    {
-     "title": "North Korea Cuts All Military Aid to Russia",
-     "description": "North Korea completely halted military aid and troop deployments to Russia due to Moscow's steps toward South Korea. How do you think this decision will affect the course of the Ukraine war?\n\n#NorthKorea #Russia #UkraineWar #Geopolitics #BreakingNews",
-     "tags": [
-      "North Korea",
-      "Russia",
-      "Kim Jong Un",
-      "Putin",
-      "Ukraine war",
-      "South Korea",
-      "military aid",
-      "foreign policy",
-      "geopolitics",
-      "breaking news"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#NorthKorea",
-      "#Russia",
-      "#UkraineWar",
-      "#Geopolitics",
-      "#BreakingNews"
-     ],
-     "lang": "en",
-     "topic": "North Korea stops military aid to Russia",
-     "tts": "edge",
-     "duration": 29.94,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46402932062-en/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46402932062-en/thumb.jpg",
-     "scenes": [
-      {
-       "text": "North Korea halted all military aid to Russia and announced it will no longer send troops.",
-       "headline": "Aid Cut",
-       "accent": "Shock",
-       "search": "north korea military",
-       "style": "headline",
-       "countries": [
-        "PRK",
-        "RUS"
-       ],
-       "country_names": [
-        "Kuzey Kore",
-        "Rusya"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "The radical decision stems from Moscow’s desire to improve ties with South Korea.",
-       "headline": "Moscow Move",
-       "accent": "Crisis",
-       "search": "diplomacy meeting",
-       "style": "subtitle",
-       "countries": [
-        "RUS",
-        "KOR"
-       ],
-       "country_names": [
-        "Rusya",
-        "Güney Kore"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "The Russian Deputy Foreign Minister’s visit to Seoul marked a turning point in bilateral relations, according to the speaker.",
-       "headline": "Historic Break",
-       "accent": "Agreement",
-       "search": "seoul city night",
-       "style": "headline",
-       "countries": [
-        "RUS",
-        "KOR",
-        "PRK"
-       ],
-       "country_names": [
-        "Rusya",
-        "Güney Kore",
-        "Kuzey Kore"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "With this move, Moscow loses the military and logistical support it received from North Korea.",
-       "headline": "Logistical Blow",
-       "accent": "Strategy",
-       "search": "military ammunition warehouse",
-       "style": "subtitle",
-       "countries": [
-        "RUS",
-        "UKR"
-       ],
-       "country_names": [
-        "Rusya",
-        "Ukrayna"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Do you think North Korea’s decision completely shifts the balance on the front?",
-       "headline": "Your Take",
-       "accent": "Comments",
-       "search": "world map globe",
-       "style": "headline",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=Jhrq2JbjAbY",
-     "publish_at": "2026-11-30T10:56:14Z",
-     "elevenlabs": {
-      "used": 31945,
-      "limit": 40000,
-      "left": 8055,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 8.055 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46402932062-en"
-    },
-    {
-     "title": "Nordkorea stoppt alle Militärhilfen an Russland",
-     "description": "Nordkorea hat alle Militärhilfen und Truppenentsendungen an Russland vollständig eingestellt, weil Moskau seine Beziehungen zu Südkorea ausbaut. Wie wirkt sich diese Entscheidung Ihrer Meinung nach auf den Ukraine‑Krieg aus?\n\n#Nordkorea #Russland #UkraineKrieg #Geopolitik #Eilmeldung",
-     "tags": [
-      "Nordkorea",
-      "Russland",
-      "Kim Jong Un",
-      "Putin",
-      "Ukrainekrieg",
-      "Südkorea",
-      "Militärhilfe",
-      "Außenpolitik",
-      "Geopolitik",
-      "Eilmeldungen"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#Nordkorea",
-      "#Russland",
-      "#UkraineKrieg",
-      "#Geopolitik",
-      "#Eilmeldung"
-     ],
-     "lang": "de",
-     "topic": "North Korea stops military aid to Russia",
-     "tts": "edge",
-     "duration": 34.33,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46402932062-de/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46402932062-de/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Nordkorea stoppt alle Militärhilfen an Russland und kündigt an, keine Soldaten mehr zu entsenden.",
-       "headline": "Hilfe gestoppt",
-       "accent": "Schock",
-       "search": "north korea military",
-       "style": "headline",
-       "countries": [
-        "PRK",
-        "RUS"
-       ],
-       "country_names": [
-        "Kuzey Kore",
-        "Rusya"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Hinter dieser radikalen Entscheidung steht Moskaus Wunsch, die Beziehungen zu Südkorea zu vertiefen.",
-       "headline": "Moskaus Schachzug",
-       "accent": "Krise",
-       "search": "diplomacy meeting",
-       "style": "subtitle",
-       "countries": [
-        "RUS",
-        "KOR"
-       ],
-       "country_names": [
-        "Rusya",
-        "Güney Kore"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Der Besuch des russischen Vizeministers in Seoul markiert laut Sprecher einen wichtigen Wendepunkt in den bilateralen Beziehungen.",
-       "headline": "Historischer Bruch",
-       "accent": "Abkommen",
-       "search": "seoul city night",
-       "style": "headline",
-       "countries": [
-        "RUS",
-        "KOR",
-        "PRK"
-       ],
-       "country_names": [
-        "Rusya",
-        "Güney Kore",
-        "Kuzey Kore"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Damit verliert die russische Führung die militärische und logistische Unterstützung Nordkoreas.",
-       "headline": "Logistischer Schlag",
-       "accent": "Strategie",
-       "search": "military ammunition warehouse",
-       "style": "subtitle",
-       "countries": [
-        "RUS",
-        "UKR"
-       ],
-       "country_names": [
-        "Rusya",
-        "Ukrayna"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Glauben Sie, dass Nordkoreas Entscheidung das Gleichgewicht an der Front vollständig verändert?",
-       "headline": "Ihre Meinung",
-       "accent": "Kommentare",
-       "search": "world map globe",
-       "style": "headline",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=Jhrq2JbjAbY",
-     "publish_at": "2026-11-30T10:57:30Z",
-     "elevenlabs": {
-      "used": 31945,
-      "limit": 40000,
-      "left": 8055,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 8.055 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": false,
-     "tag": "auto-46402932062-de"
-    }
-   ],
-   "ts": "2026-11-30T10:52:33"
-  }
- },
+ "pending": {},
  "_removed": [
   "32fa0d1d693a",
   "af6ed91f3a79",
@@ -879,7 +510,8 @@
   "489d6305e204",
   "393c62fdf88e",
   "f56b077138ce",
-  "2af1e274cc83"
+  "2af1e274cc83",
+  "b4f8107a5aff"
  ],
  "reminded": "2026-11-30",
  "yt_stories": {
@@ -1779,6 +1411,15 @@
     "2026-11-30": {
      "actions_dk": 1
     }
+   },
+   "46574454511-0b7597": {
+    "2026-12-01": {
+     "actions_dk": 28,
+     "onay": 1,
+     "yayin_tr": 1,
+     "yayin_en": 1,
+     "yayin_de": 1
+    }
    }
   },
   "gunluk": {
@@ -1902,6 +1543,13 @@
     "ceviri_nemotron": 4,
     "ses_kota_yedek": 2,
     "actions_dk": 17,
+    "onay": 1,
+    "yayin_tr": 1,
+    "yayin_en": 1,
+    "yayin_de": 1
+   },
+   "2026-12-01": {
+    "actions_dk": 28,
     "onay": 1,
     "yayin_tr": 1,
     "yayin_en": 1,
