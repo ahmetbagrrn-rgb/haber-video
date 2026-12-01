@@ -1,0 +1,17 @@
+name: Gunluk istatistik (Claude)
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # her gun 09:00 TSI
+  workflow_dispatch:
+
+jobs:
+  istatistik:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Make'e istatistik istegi gonder
+        env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+        run: |
+          if [ -z "$MAKE_WEBHOOK_URL" ]; then echo "MAKE_WEBHOOK_URL yok"; exit 1; fi
+          curl -fsS -X POST "$MAKE_WEBHOOK_URL" -H "Content-Type: application/json" -d '{"task":"istatistik"}'
