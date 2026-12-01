@@ -302,12 +302,17 @@
    "topic": "Israel allows international force in Gaza and cancels government talks",
    "ts": "2026-12-01T09:42:44",
    "summary": "İsrail Gazze'ye Uluslararası Gücün Girişine İzin Verdi. İsrail, uluslararası istikrar gücünün Gazze şeridine girişine resmi olarak onay verdi. Anlaşma kapsamında Hamas'ın silahsızlanması ve bölgedeki suikastlerin durdurulması şart koşuluyor. Bu kritik karar alınırken Başbakan Netanyahu ile muhalefet arasındaki birlik görüşmeleri çöktü. Muhalefet lideri Eizenkot, mevcut şartların kabul edilemez olduğunu ve hükümeti devireceklerini açıkladı. Yaşanan bu siyasi tıkanıklık, Türkiye'nin de yakından izlediği bölgedeki diplomatik dengeleri sarsabilir. Sence Netanyahu bu siyasi baskıya daha ne kadar direnebilir?"
+  },
+  {
+   "topic": "Iran threatens US regional AI and data centers",
+   "ts": "2026-12-01T11:51:30",
+   "summary": "İran ABD'nin Yapay Zeka Merkezlerini Vurmakla Tehdit Etti. İran'a göre, olası bir ABD saldırısında bölgedeki Amerikan yapay zeka ve veri merkezleri vurularak ABD ekonomisi sıkıntıya sokulacak. Gerilim tırmanırken Hürmüz'de üç tanker patladı, ABD bir gemiyi vurdu ve İran ilk kez insansız denizaltı aracı kullandı. İran'ın açıklamasına göre, Amerikan veri altyapısı hedef alınarak Washington ekonomisinin sıkıntıya sokulması planlanıyor. Bu hamle, küresel çatışmaların artık veri ağlarına ve teknolojiye sıçradığını gösteriyor. Bölgedeki gelişmeler Türkiye'deki akaryakıt fiyatları ve dijital hizmetler açısından risk oluşturabilir. Sence İran, ABD'nin teknoloji üslerini gerçekten vurabilir mi?"
   }
  ],
  "daily": {
   "2026-11-29": 1,
   "2026-11-30": 2,
-  "2026-12-01": 1
+  "2026-12-01": 2
  },
  "scheduled": {
   "en": [
@@ -445,7 +450,405 @@
    "2026-12-01T12:30:00Z"
   ]
  },
- "pending": {},
+ "pending": {
+  "95dd8e45961c": {
+   "results": [
+    {
+     "title": "İran ABD'nin Yapay Zeka Merkezlerini Vurmakla Tehdit Etti",
+     "description": "İran, olası bir saldırıda Amerikan yapay zeka ve veri merkezlerini hedef alacağını duyurdu.\nSizce Orta Doğu'daki bu kriz küresel ekonomiyi sarsar mı?\n\n#İran #ABD #YapayZeka #Hürmüz #Jeopolitik",
+     "tags": [
+      "İran",
+      "ABD",
+      "Hürmüz Boğazı",
+      "yapay zeka",
+      "Orta Doğu gerilimi",
+      "veri merkezleri",
+      "Trump",
+      "enerji krizi",
+      "askeri teknoloji"
+     ],
+     "long": false,
+     "thumbs": [],
+     "hashtags": [
+      "#İran",
+      "#ABD",
+      "#YapayZeka",
+      "#Hürmüz",
+      "#Jeopolitik"
+     ],
+     "lang": "tr",
+     "topic": "Iran threatens US regional AI and data centers",
+     "tts": "elevenlabs",
+     "duration": 44.65,
+     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46638778072-tr/video.mp4",
+     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46638778072-tr/thumb.jpg",
+     "scenes": [
+      {
+       "text": "İran'a göre, olası bir ABD saldırısında bölgedeki Amerikan yapay zeka ve veri merkezleri vurularak ABD ekonomisi sıkıntıya sokulacak.",
+       "headline": "YAPAY ZEKA",
+       "accent": "HEDEFTE",
+       "search": "server room technology",
+       "style": "headline",
+       "countries": [
+        "IRN",
+        "USA"
+       ],
+       "country_names": [
+        "İran",
+        "ABD"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Gerilim tırmanırken Hürmüz'de üç tanker patladı, ABD bir gemiyi vurdu ve İran ilk kez insansız denizaltı aracı kullandı.",
+       "headline": "HÜRMÜZ'DE PATLAMA",
+       "accent": "GERİLİM",
+       "search": "oil tanker ocean",
+       "style": "subtitle",
+       "countries": [
+        "IRN"
+       ],
+       "country_names": [
+        "İran"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "İran'ın açıklamasına göre, Amerikan veri altyapısı hedef alınarak Washington ekonomisinin sıkıntıya sokulması planlanıyor.",
+       "headline": "EKONOMİK DARBE",
+       "accent": "TEHDİT",
+       "search": "cyber digital code",
+       "style": "headline",
+       "countries": [
+        "IRN",
+        "USA"
+       ],
+       "country_names": [
+        "İran",
+        "ABD"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Bu hamle, küresel çatışmaların artık veri ağlarına ve teknolojiye sıçradığını gösteriyor.",
+       "headline": "YENİ SAVAŞ",
+       "accent": "BOYUTU",
+       "search": "satellite globe network",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Bölgedeki gelişmeler Türkiye'deki akaryakıt fiyatları ve dijital hizmetler açısından risk oluşturabilir.",
+       "headline": "TÜRKİYE'YE ETKİSİ",
+       "accent": "RİSK",
+       "search": "gas station pump",
+       "style": "headline",
+       "countries": [
+        "TUR"
+       ],
+       "country_names": [
+        "Türkiye"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Sence İran, ABD'nin teknoloji üslerini gerçekten vurabilir mi?",
+       "headline": "SENİN FİKRİN",
+       "accent": "NE",
+       "search": "military radar screen",
+       "style": "subtitle",
+       "countries": [
+        "IRN",
+        "USA"
+       ],
+       "country_names": [
+        "İran",
+        "ABD"
+       ],
+       "chapter": null
+      }
+     ],
+     "chat_id": null,
+     "source": "https://www.youtube.com/watch?v=eno6AIgkeak",
+     "publish_at": "2026-12-01T11:50:34Z",
+     "elevenlabs": {
+      "used": 32417,
+      "limit": 40000,
+      "left": 7583,
+      "reset_unix": 1797163511
+     },
+     "quota_text": "ElevenLabs: 7.583 / 40.000 karakter kaldı (bu video 630 karakter)",
+     "test": false,
+     "instagram": true,
+     "tag": "auto-46638778072-tr"
+    },
+    {
+     "title": "Iran Threatens to Strike US AI Data Centers in Middle East",
+     "description": "Iran has threatened to target US artificial intelligence hubs to cripple the American economy.\nDo you think data centers are now primary military targets?\n\n#IranThreat #CyberWarfare #AIDataCenters #Geopolitics",
+     "tags": [
+      "Iran US tension",
+      "Iran AI threat",
+      "data center attack",
+      "cyber warfare",
+      "US economy disruption",
+      "Middle East crisis",
+      "cloud security",
+      "geopolitics news",
+      "US Iran conflict"
+     ],
+     "long": false,
+     "thumbs": [],
+     "hashtags": [
+      "#IranThreat",
+      "#CyberWarfare",
+      "#AIDataCenters",
+      "#Geopolitics"
+     ],
+     "lang": "en",
+     "topic": "Iran threatens to strike US AI data centers",
+     "tts": "edge",
+     "duration": 37.51,
+     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46638778072-en/video.mp4",
+     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46638778072-en/thumb.jpg",
+     "scenes": [
+      {
+       "text": "Iran threatened to attack American artificial intelligence and data centers in the Middle East.",
+       "headline": "AI TARGETED",
+       "accent": "Threat",
+       "search": "data center server",
+       "style": "headline",
+       "countries": [
+        "IRN",
+        "USA"
+       ],
+       "country_names": [
+        "Iran",
+        "United States"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "According to Iranian officials, hitting these tech hubs would directly paralyze the United States economy.",
+       "headline": "ECONOMIC BLOW",
+       "accent": "Strategy",
+       "search": "digital grid cyber",
+       "style": "subtitle",
+       "countries": [
+        "IRN",
+        "USA"
+       ],
+       "country_names": [
+        "Iran",
+        "United States"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Teheran's warning marks a dangerous escalation targeting critical international tech infrastructure.",
+       "headline": "WARFARE SHIFT",
+       "accent": "Infrastructure",
+       "search": "cyber attack map",
+       "style": "headline",
+       "countries": [
+        "IRN"
+       ],
+       "country_names": [
+        "Iran"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Modern warfare is officially expanding beyond physical battlefields straight into vital cloud networks.",
+       "headline": "DIGITAL FRONTLINE",
+       "accent": "Expansion",
+       "search": "cloud network technology",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Disruptions could potentially crash critical cloud services and financial platforms used across America.",
+       "headline": "US DISRUPTIONS",
+       "accent": "Vulnerability",
+       "search": "american business computer",
+       "style": "headline",
+       "countries": [
+        "USA"
+       ],
+       "country_names": [
+        "United States"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Can Iran really execute a strike against American technology infrastructure?",
+       "headline": "REAL THREAT",
+       "accent": "Analysis",
+       "search": "military satellite space",
+       "style": "subtitle",
+       "countries": [
+        "IRN",
+        "USA"
+       ],
+       "country_names": [
+        "Iran",
+        "United States"
+       ],
+       "chapter": null
+      }
+     ],
+     "chat_id": null,
+     "source": "https://www.youtube.com/watch?v=eno6AIgkeak",
+     "publish_at": "2026-12-01T11:54:26Z",
+     "elevenlabs": {
+      "used": 32417,
+      "limit": 40000,
+      "left": 7583,
+      "reset_unix": 1797163511
+     },
+     "quota_text": "ElevenLabs: 7.583 / 40.000 karakter kaldı (bu video ücretsiz ses)",
+     "test": false,
+     "instagram": true,
+     "tag": "auto-46638778072-en"
+    },
+    {
+     "title": "Iran droht mit Angriff auf US-KI-Zentren",
+     "description": "Iran kündigt an, im Falle eines Angriffs amerikanische KI- und Rechenzentren anzugreifen. Glauben Sie, dass diese Krise im Nahen Osten die Weltwirtschaft erschüttert?\n\n#Iran #USA #KI #Hormus #Geopolitik",
+     "tags": [
+      "Iran",
+      "USA",
+      "Hormus-Straße",
+      "künstliche Intelligenz",
+      "Nahost-Spannungen",
+      "Rechenzentren",
+      "Trump",
+      "Energiekrise",
+      "Militärtechnologie"
+     ],
+     "long": false,
+     "thumbs": [],
+     "hashtags": [
+      "#Iran",
+      "#USA",
+      "#KI",
+      "#Hormus",
+      "#Geopolitik"
+     ],
+     "lang": "de",
+     "topic": "Iran threatens US regional AI and data centers",
+     "tts": "edge",
+     "duration": 35.25,
+     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46638778072-de/video.mp4",
+     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46638778072-de/thumb.jpg",
+     "scenes": [
+      {
+       "text": "Iran droht, US-KI- und Rechenzentren bei einem Angriff anzugreifen, um die US-Wirtschaft zu treffen.",
+       "headline": "KI",
+       "accent": "ZIEL",
+       "search": "server room technology",
+       "style": "headline",
+       "countries": [
+        "IRN",
+        "USA"
+       ],
+       "country_names": [
+        "İran",
+        "ABD"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Drei Tanker explodieren in Hormus, die USA versenken ein Schiff, Iran nutzt erstmals eine unbemannte U-Boot-Drohne.",
+       "headline": "EXPLOSION IN HORMUS",
+       "accent": "SPANNUNG",
+       "search": "oil tanker ocean",
+       "style": "subtitle",
+       "countries": [
+        "IRN"
+       ],
+       "country_names": [
+        "İran"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Iran will US-Dateninfrastruktur angreifen, um Washington ökonomisch zu schwächen.",
+       "headline": "WIRTSCHAFTLICHER SCHLAG",
+       "accent": "DROHUNG",
+       "search": "cyber digital code",
+       "style": "headline",
+       "countries": [
+        "IRN",
+        "USA"
+       ],
+       "country_names": [
+        "İran",
+        "ABD"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Konflikte greifen nun auf Daten- und Technologienetze über.",
+       "headline": "NEUER KRIEG",
+       "accent": "DIMENSION",
+       "search": "satellite globe network",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Regionale Eskalation gefährdet türkische Kraftstoffpreise und digitale Dienste.",
+       "headline": "AUSWIRKUNGEN AUF TÜRKEI",
+       "accent": "RISIKO",
+       "search": "gas station pump",
+       "style": "headline",
+       "countries": [
+        "TUR"
+       ],
+       "country_names": [
+        "Türkiye"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Könnte Iran US-Technologiebasen wirklich treffen?",
+       "headline": "IHRE MEINUNG",
+       "accent": "WAS",
+       "search": "military radar screen",
+       "style": "subtitle",
+       "countries": [
+        "IRN",
+        "USA"
+       ],
+       "country_names": [
+        "İran",
+        "ABD"
+       ],
+       "chapter": null
+      }
+     ],
+     "chat_id": null,
+     "source": "https://www.youtube.com/watch?v=eno6AIgkeak",
+     "publish_at": "2026-12-01T11:56:27Z",
+     "elevenlabs": {
+      "used": 32417,
+      "limit": 40000,
+      "left": 7583,
+      "reset_unix": 1797163511
+     },
+     "quota_text": "ElevenLabs: 7.583 / 40.000 karakter kaldı (bu video ücretsiz ses)",
+     "test": false,
+     "instagram": false,
+     "tag": "auto-46638778072-de"
+    }
+   ],
+   "ts": "2026-12-01T11:51:30"
+  }
+ },
  "_removed": [
   "32fa0d1d693a",
   "af6ed91f3a79",
@@ -900,7 +1303,8 @@
     }
    ],
    "used": [
-    0
+    0,
+    1
    ]
   }
  },
@@ -1479,6 +1883,26 @@
      "yayin_en": 1,
      "yayin_de": 1
     }
+   },
+   "46638778072-8def2c": {
+    "2026-12-01": {
+     "uretilen": 3,
+     "render_sn": 460.1,
+     "render_n": 3,
+     "prov:gemini:ok": 2,
+     "prov:gemini_1:ok": 2,
+     "prov:openrouter_nemotron:ok": 1,
+     "prov:openrouter_nemotron:hata": 1,
+     "prov:make_metin:hata": 1,
+     "ses:elevenlabs": 1,
+     "ses:edge": 2,
+     "llm_cagri": 4,
+     "llm_tamamen_basarisiz": 1,
+     "ceviri_yedek": 1,
+     "ses_kota_yedek": 1,
+     "ceviri_nemotron": 1,
+     "actions_dk": 11
+    }
    }
   },
   "gunluk": {
@@ -1608,25 +2032,30 @@
     "yayin_de": 1
    },
    "2026-12-01": {
-    "actions_dk": 92,
+    "actions_dk": 103,
     "onay": 2,
     "yayin_tr": 2,
     "yayin_en": 2,
     "yayin_de": 2,
-    "uretilen": 3,
-    "render_sn": 394.5,
-    "render_n": 3,
-    "prov:gemini:ok": 1,
+    "uretilen": 6,
+    "render_sn": 854.6,
+    "render_n": 6,
+    "prov:gemini:ok": 3,
     "prov:gemini_1:hata": 1,
     "prov:gemini_2:ok": 1,
     "prov:gemini_2:yedek": 1,
-    "prov:openrouter_nemotron:ok": 2,
-    "ses:elevenlabs": 1,
-    "ses:edge": 2,
-    "llm_cagri": 3,
+    "prov:openrouter_nemotron:ok": 3,
+    "ses:elevenlabs": 2,
+    "ses:edge": 4,
+    "llm_cagri": 7,
     "llm_yedek": 1,
-    "ceviri_nemotron": 2,
-    "ses_kota_yedek": 1
+    "ceviri_nemotron": 3,
+    "ses_kota_yedek": 2,
+    "prov:gemini_1:ok": 2,
+    "prov:openrouter_nemotron:hata": 1,
+    "prov:make_metin:hata": 1,
+    "llm_tamamen_basarisiz": 1,
+    "ceviri_yedek": 1
    }
   }
  }
