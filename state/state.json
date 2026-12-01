@@ -1,5 +1,5 @@
 {
- "tg_offset": 691897512,
+ "tg_offset": 691897513,
  "owner_chat": 1547879966,
  "processed": [
   "yt:si67TZv2Xxg",
@@ -348,7 +348,8 @@
    "2026-11-28T20:00:00Z",
    "2026-11-29T20:00:00Z",
    "2026-11-30T13:00:00Z",
-   "2026-12-01T13:00:00Z"
+   "2026-12-01T13:00:00Z",
+   "2026-12-01T17:00:00Z"
   ],
   "de": [
    "2026-11-19T18:30:00Z",
@@ -401,7 +402,8 @@
    "2026-11-29T07:00:00Z",
    "2026-11-29T19:30:00Z",
    "2026-11-30T11:00:00Z",
-   "2026-12-01T07:00:00Z"
+   "2026-12-01T07:00:00Z",
+   "2026-12-01T11:00:00Z"
   ],
   "tr": [
    "2026-11-20T06:30:00Z",
@@ -439,403 +441,11 @@
    "2026-11-28T18:00:00Z",
    "2026-11-30T06:30:00Z",
    "2026-11-30T12:30:00Z",
-   "2026-12-01T06:30:00Z"
+   "2026-12-01T06:30:00Z",
+   "2026-12-01T12:30:00Z"
   ]
  },
- "pending": {
-  "827fc3543dc7": {
-   "results": [
-    {
-     "title": "İsrail Gazze'ye Uluslararası Gücün Girişine İzin Verdi",
-     "description": "İsrail, uluslararası istikrar gücünün Gazze'ye girmesine onay verirken Netanyahu hükümet kurma girişimini askıya aldı. Sence İsrail siyasetindeki bu kriz Netanyahu'nun sonunu mu getirecek?\n\n#İsrail #Gazze #Netanyahu #Siyaset",
-     "tags": [
-      "İsrail",
-      "Gazze",
-      "Netanyahu",
-      "Gadi Eizenkot",
-      "Hamas",
-      "Orta Doğu",
-      "uluslararası güç",
-      "İsrail siyaseti"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#İsrail",
-      "#Gazze",
-      "#Netanyahu",
-      "#Siyaset"
-     ],
-     "lang": "tr",
-     "topic": "Israel allows international force in Gaza and cancels government talks",
-     "tts": "elevenlabs",
-     "duration": 39.82,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46616244593-tr/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46616244593-tr/thumb.jpg",
-     "scenes": [
-      {
-       "text": "İsrail, uluslararası istikrar gücünün Gazze şeridine girişine resmi olarak onay verdi.",
-       "headline": "Gazze'ye Güç",
-       "accent": "Onay",
-       "search": "military checkpoint gaza",
-       "style": "headline",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Anlaşma kapsamında Hamas'ın silahsızlanması ve bölgedeki suikastlerin durdurulması şart koşuluyor.",
-       "headline": "Hamas'a Şart",
-       "accent": "Silahsızlanma",
-       "search": "soldier patrol middle east",
-       "style": "subtitle",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Bu kritik karar alınırken Başbakan Netanyahu ile muhalefet arasındaki birlik görüşmeleri çöktü.",
-       "headline": "Görüşmeler Çöktü",
-       "accent": "Kriz",
-       "search": "politicians meeting angry",
-       "style": "headline",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Muhalefet lideri Eizenkot, mevcut şartların kabul edilemez olduğunu ve hükümeti devireceklerini açıkladı.",
-       "headline": "Sert Tepki",
-       "accent": "Muhalefet",
-       "search": "parliament speech podium",
-       "style": "subtitle",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Yaşanan bu siyasi tıkanıklık, Türkiye'nin de yakından izlediği bölgedeki diplomatik dengeleri sarsabilir.",
-       "headline": "Bölgesel Etki",
-       "accent": "Denge",
-       "search": "middle east map globe",
-       "style": "headline",
-       "countries": [
-        "TUR",
-        "ISR"
-       ],
-       "country_names": [
-        "Türkiye",
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Sence Netanyahu bu siyasi baskıya daha ne kadar direnebilir?",
-       "headline": "Gelecek",
-       "accent": "Tahmin",
-       "search": "israeli prime minister",
-       "style": "subtitle",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=eno6AIgkeak",
-     "publish_at": "2026-12-01T09:44:28Z",
-     "elevenlabs": {
-      "used": 32164,
-      "limit": 40000,
-      "left": 7836,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 7.836 / 40.000 karakter kaldı (bu video 549 karakter)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46616244593-tr"
-    },
-    {
-     "title": "Israel Approves International Force Entry Into Gaza",
-     "description": "Israel approves an international stabilization force entering Gaza while Netanyahu suspends government formation talks. Will this political crisis end Netanyahu's rule?\n\n#Israel #Gaza #Netanyahu #Politics",
-     "tags": [
-      "Israel",
-      "Gaza",
-      "Netanyahu",
-      "Gadi Eizenkot",
-      "Hamas",
-      "Middle East",
-      "international force",
-      "Israeli politics"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#Israel",
-      "#Gaza",
-      "#Netanyahu",
-      "#Politics"
-     ],
-     "lang": "en",
-     "topic": "Israel allows international force in Gaza and cancels government talks",
-     "tts": "edge",
-     "duration": 33.88,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46616244593-en/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46616244593-en/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Israel officially approves an international stabilization force entering the Gaza Strip.",
-       "headline": "Force to Gaza",
-       "accent": "Approval",
-       "search": "military checkpoint gaza",
-       "style": "headline",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "The deal requires Hamas disarmament and a halt to assassinations in the area.",
-       "headline": "Condition for Hamas",
-       "accent": "Disarmament",
-       "search": "soldier patrol middle east",
-       "style": "subtitle",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Unity talks between Prime Minister Netanyahu and the opposition collapse as the decision is made.",
-       "headline": "Talks Collapse",
-       "accent": "Crisis",
-       "search": "politicians meeting angry",
-       "style": "headline",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Opposition leader Eizenkot calls the conditions unacceptable and vows to topple the government.",
-       "headline": "Sharp Reaction",
-       "accent": "Opposition",
-       "search": "parliament speech podium",
-       "style": "subtitle",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "The political deadlock could shake regional diplomatic balances closely watched by Turkey.",
-       "headline": "Regional Impact",
-       "accent": "Balance",
-       "search": "middle east map globe",
-       "style": "headline",
-       "countries": [
-        "TUR",
-        "ISR"
-       ],
-       "country_names": [
-        "Türkiye",
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "How much longer can Netanyahu withstand this political pressure?",
-       "headline": "Future",
-       "accent": "Forecast",
-       "search": "israeli prime minister",
-       "style": "subtitle",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=eno6AIgkeak",
-     "publish_at": "2026-12-01T09:45:58Z",
-     "elevenlabs": {
-      "used": 32164,
-      "limit": 40000,
-      "left": 7836,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 7.836 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46616244593-en"
-    },
-    {
-     "title": "Israel genehmigt Einmarsch internationaler Streitkräfte in Gazastreifen",
-     "description": "Israel genehmigt den Einmarsch einer internationalen Stabilisierungstruppe in den Gazastreifen, während Netanjahu die Regierungsbildung aussetzt. Wird diese Krise Netanjahus Ende bedeuten?\n\n#Israel #Gazastreifen #Netanjahu #Politik",
-     "tags": [
-      "Israel",
-      "Gazastreifen",
-      "Netanjahu",
-      "Gadi Eizenkot",
-      "Hamas",
-      "Naher Osten",
-      "internationale Streitkräfte",
-      "israelische Politik"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#Israel",
-      "#Gazastreifen",
-      "#Netanjahu",
-      "#Politik"
-     ],
-     "lang": "de",
-     "topic": "Israel allows international force in Gaza and cancels government talks",
-     "tts": "edge",
-     "duration": 35.49,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46616244593-de/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46616244593-de/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Israel hat offiziell den Einmarsch einer internationalen Stabilisierungstruppe in den Gazastreifen genehmigt.",
-       "headline": "Einmarsch genehmigt",
-       "accent": "Genehmigung",
-       "search": "military checkpoint gaza",
-       "style": "headline",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Im Abkommen wird Hamas-Entwaffnung und Ende der Anschläge gefordert.",
-       "headline": "Bedingung an Hamas",
-       "accent": "Entwaffnung",
-       "search": "soldier patrol middle east",
-       "style": "subtitle",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Bei dieser Entscheidung brachen die Einheitsgespräche zwischen Netanjahu und der Opposition zusammen.",
-       "headline": "Gespräche gescheitert",
-       "accent": "Krise",
-       "search": "politicians meeting angry",
-       "style": "headline",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Eizenkot nannte die Bedingungen inakzeptabel und drohte, die Regierung zu stürzen.",
-       "headline": "Schärfste Reaktion",
-       "accent": "Opposition",
-       "search": "parliament speech podium",
-       "style": "subtitle",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Die Blockade könnte die regionalen diplomatischen Gleichgewichte erschüttern, die auch die Türkei beobachtet.",
-       "headline": "Regionale Auswirkungen",
-       "accent": "Gleichgewicht",
-       "search": "middle east map globe",
-       "style": "headline",
-       "countries": [
-        "TUR",
-        "ISR"
-       ],
-       "country_names": [
-        "Türkiye",
-        "İsrail"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Wie lange kann Netanjahu diesem politischen Druck noch standhalten?",
-       "headline": "Zukunft",
-       "accent": "Prognose",
-       "search": "israeli prime minister",
-       "style": "subtitle",
-       "countries": [
-        "ISR"
-       ],
-       "country_names": [
-        "İsrail"
-       ],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=eno6AIgkeak",
-     "publish_at": "2026-12-01T09:47:40Z",
-     "elevenlabs": {
-      "used": 32164,
-      "limit": 40000,
-      "left": 7836,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 7.836 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": false,
-     "tag": "auto-46616244593-de"
-    }
-   ],
-   "ts": "2026-12-01T09:42:44"
-  }
- },
+ "pending": {},
  "_removed": [
   "32fa0d1d693a",
   "af6ed91f3a79",
@@ -909,7 +519,8 @@
   "393c62fdf88e",
   "f56b077138ce",
   "2af1e274cc83",
-  "b4f8107a5aff"
+  "b4f8107a5aff",
+  "827fc3543dc7"
  ],
  "reminded": "2026-11-30",
  "yt_stories": {
@@ -1859,6 +1470,15 @@
      "ceviri_nemotron": 2,
      "ses_kota_yedek": 1
     }
+   },
+   "46613065035-6e9fba": {
+    "2026-12-01": {
+     "actions_dk": 46,
+     "onay": 1,
+     "yayin_tr": 1,
+     "yayin_en": 1,
+     "yayin_de": 1
+    }
    }
   },
   "gunluk": {
@@ -1988,11 +1608,11 @@
     "yayin_de": 1
    },
    "2026-12-01": {
-    "actions_dk": 46,
-    "onay": 1,
-    "yayin_tr": 1,
-    "yayin_en": 1,
-    "yayin_de": 1,
+    "actions_dk": 92,
+    "onay": 2,
+    "yayin_tr": 2,
+    "yayin_en": 2,
+    "yayin_de": 2,
     "uretilen": 3,
     "render_sn": 394.5,
     "render_n": 3,
