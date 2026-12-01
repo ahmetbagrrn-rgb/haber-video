@@ -1545,6 +1545,11 @@
      "yayin_en": 2,
      "yayin_de": 2
     }
+   },
+   "46691514306-63f667": {
+    "2026-12-01": {
+     "actions_dk": 1
+    }
    }
   },
   "gunluk": {
@@ -1674,7 +1679,7 @@
     "yayin_de": 1
    },
    "2026-12-01": {
-    "actions_dk": 162,
+    "actions_dk": 163,
     "onay": 4,
     "yayin_tr": 4,
     "yayin_en": 4,
