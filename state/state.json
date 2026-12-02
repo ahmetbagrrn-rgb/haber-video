@@ -313,12 +313,17 @@
    "topic": "Poland bypasses NATO Article 5 for Baltic defense",
    "ts": "2026-12-01T14:11:19",
    "summary": "Polonya Baltık Ülkeleri İçin NATO'yu Beklemeyecek. Polonya yönetimi Baltık ülkelerine yapılacak saldırıda NATO kararını beklemeyeceğini duyurdu. Varşova yönetimi bölgeye doğrudan askeri birlik göndereceğini resmi olarak açıkladı. Jeffrey Sachs'a göre Amerika Birleşik Devletleri'nin dünyayı koruyacak gücü kalmadı. Bu hamle müttefiklerin Washington'a olan güvenlik bağımlılığını ciddi şekilde sorgulatıyor. Avrupa'daki bu güvenlik değişimi Türkiye'nin batı sınırındaki savunma dengelerini de etkileyebilir. Sence Avrupa ülkeleri güvenlikleri için tamamen kendi ordularına mı güvenmeli?"
+  },
+  {
+   "topic": "Cyberattacks trigger emergency warnings across Western nations",
+   "ts": "2026-12-02T09:37:34",
+   "summary": "Avrupa ve Kanada'da Siber Alarm: 72 Saatlik Acil Stok Çağrısı. Batı genelindeki siber saldırılar kamu sistemlerini durdurarak acil durum ilan ettirdi. Kanada kamu sitelerini kapatırken Fransa vatandaşlarına 72 saatlik stok yapma çağrısında bulundu. Belçika Merkez Bankası eski Başkan Yardımcısı Tom'a göre, sistem kapanmalarına karşı vatandaşların nakit para taşıması tavsiye edildi. Yapay zeka destekli korsanların kritik altyapıları hedef alması küresel güvenlik açıklarını ortaya çıkarıyor. Dijital sistemlerin çökmesi günlük alışverişten temel enerji tedarikine kadar herkesi doğrudan etkileyebilir. Olası bir kesintiye karşı siz evinizde nakit para veya acil stok tutuyor musunuz?"
   }
  ],
  "daily": {
-  "2026-11-29": 1,
   "2026-11-30": 2,
-  "2026-12-01": 3
+  "2026-12-01": 3,
+  "2026-12-02": 1
  },
  "scheduled": {
   "en": [
@@ -462,7 +467,352 @@
    "2026-12-01T18:00:00Z"
   ]
  },
- "pending": {},
+ "pending": {
+  "5a3229aa697b": {
+   "results": [
+    {
+     "title": "Avrupa ve Kanada'da Siber Alarm: 72 Saatlik Acil Stok Çağrısı",
+     "description": "Avrupa ve Kanada'da artan siber saldırılar nedeniyle 72 saatlik acil stok uyarıları başladı.\nSizce dijital sistemler tamamen çökse hazırlıklı mısınız?\n\n#SiberSaldırı #Avrupa #AcilDurum #Teknoloji",
+     "tags": [
+      "siber saldırı",
+      "avrupa siber güvenlik",
+      "kanada siber saldırı",
+      "fransa acil durum stoku",
+      "belçika merkez bankası",
+      "nakit uyarısı",
+      "yapay zeka korsanları",
+      "dijital kriz"
+     ],
+     "long": false,
+     "thumbs": [],
+     "hashtags": [
+      "#SiberSaldırı",
+      "#Avrupa",
+      "#AcilDurum",
+      "#Teknoloji"
+     ],
+     "lang": "tr",
+     "topic": "Cyberattacks trigger emergency warnings across Western nations",
+     "tts": "elevenlabs",
+     "duration": 43.53,
+     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46850604328-tr/video.mp4",
+     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46850604328-tr/thumb.jpg",
+     "scenes": [
+      {
+       "text": "Batı genelindeki siber saldırılar kamu sistemlerini durdurarak acil durum ilan ettirdi.",
+       "headline": "SİBER ALARM",
+       "accent": "KRİZ",
+       "search": "cyber attack matrix",
+       "style": "headline",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Kanada kamu sitelerini kapatırken Fransa vatandaşlarına 72 saatlik stok yapma çağrısında bulundu.",
+       "headline": "72 SAAT",
+       "accent": "STOK",
+       "search": "emergency food supply",
+       "style": "subtitle",
+       "countries": [
+        "CAN",
+        "FRA"
+       ],
+       "country_names": [
+        "Kanada",
+        "Fransa"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Belçika Merkez Bankası eski Başkan Yardımcısı Tom'a göre, sistem kapanmalarına karşı vatandaşların nakit para taşıması tavsiye edildi.",
+       "headline": "NAKİT UYARISI",
+       "accent": "BANKA",
+       "search": "cash money count",
+       "style": "headline",
+       "countries": [
+        "BEL"
+       ],
+       "country_names": [
+        "Belçika"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Yapay zeka destekli korsanların kritik altyapıları hedef alması küresel güvenlik açıklarını ortaya çıkarıyor.",
+       "headline": "YAPAY ZEKA",
+       "accent": "TEHDİT",
+       "search": "hacker server room",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Dijital sistemlerin çökmesi günlük alışverişten temel enerji tedarikine kadar herkesi doğrudan etkileyebilir.",
+       "headline": "DİJİTAL ÇÖKÜŞ",
+       "accent": "RİSK",
+       "search": "atm machine offline",
+       "style": "headline",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Olası bir kesintiye karşı siz evinizde nakit para veya acil stok tutuyor musunuz?",
+       "headline": "HAZIR MISINIZ",
+       "accent": "SORU",
+       "search": "worried person smartphone",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      }
+     ],
+     "chat_id": null,
+     "source": "https://www.youtube.com/watch?v=ReuJPivNpw4",
+     "publish_at": "2026-12-02T09:38:33Z",
+     "elevenlabs": {
+      "used": 32877,
+      "limit": 40000,
+      "left": 7123,
+      "reset_unix": 1797163511
+     },
+     "quota_text": "ElevenLabs: 7.123 / 40.000 karakter kaldı (bu video 617 karakter)",
+     "test": false,
+     "instagram": true,
+     "tag": "auto-46850604328-tr"
+    },
+    {
+     "title": "Europe and Canada Sound Cyber Alarm: 72‑Hour Emergency Stock Call",
+     "description": "Rising cyber attacks in Europe and Canada triggered 72‑hour emergency stock warnings. Are you prepared if digital systems completely fail?\n\n#CyberAttack #Europe #Emergency #Technology",
+     "tags": [
+      "cyber attack",
+      "europe cyber security",
+      "canada cyber attack",
+      "france emergency stock",
+      "belgium central bank",
+      "cash warning",
+      "ai pirates",
+      "digital crisis"
+     ],
+     "long": false,
+     "thumbs": [],
+     "hashtags": [
+      "#CyberAttack",
+      "#Europe",
+      "#Emergency",
+      "#Technology"
+     ],
+     "lang": "en",
+     "topic": "Cyberattacks trigger emergency warnings across Western nations",
+     "tts": "edge",
+     "duration": 35.01,
+     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46850604328-en/video.mp4",
+     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46850604328-en/thumb.jpg",
+     "scenes": [
+      {
+       "text": "Cyber attacks across the West halted government systems, prompting emergency declarations.",
+       "headline": "CYBER ALARM",
+       "accent": "CRISIS",
+       "search": "cyber attack matrix",
+       "style": "headline",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Canada shut down public sites while France urged citizens to stockpile for 72 hours.",
+       "headline": "72 HOURS",
+       "accent": "STOCKPILE",
+       "search": "emergency food supply",
+       "style": "subtitle",
+       "countries": [
+        "CAN",
+        "FRA"
+       ],
+       "country_names": [
+        "Kanada",
+        "Fransa"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Belgium’s Central Bank former Deputy Governor Tom advised people to carry cash against system shutdowns.",
+       "headline": "CASH WARNING",
+       "accent": "BANK",
+       "search": "cash money count",
+       "style": "headline",
+       "countries": [
+        "BEL"
+       ],
+       "country_names": [
+        "Belçika"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "AI‑backed pirates targeting critical infrastructure expose global security gaps.",
+       "headline": "AI THREAT",
+       "accent": "THREAT",
+       "search": "hacker server room",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "A digital collapse could hit everything from daily shopping to basic energy supply.",
+       "headline": "DIGITAL COLLAPSE",
+       "accent": "RISK",
+       "search": "atm machine offline",
+       "style": "headline",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Do you keep cash or emergency supplies at home for a possible outage?",
+       "headline": "ARE YOU READY",
+       "accent": "QUESTION",
+       "search": "worried person smartphone",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      }
+     ],
+     "chat_id": null,
+     "source": "https://www.youtube.com/watch?v=ReuJPivNpw4",
+     "publish_at": "2026-12-02T09:40:39Z",
+     "elevenlabs": {
+      "used": 32877,
+      "limit": 40000,
+      "left": 7123,
+      "reset_unix": 1797163511
+     },
+     "quota_text": "ElevenLabs: 7.123 / 40.000 karakter kaldı (bu video ücretsiz ses)",
+     "test": false,
+     "instagram": true,
+     "tag": "auto-46850604328-en"
+    },
+    {
+     "title": "Europa und Kanada rufen 72-Stunden-Notvorrat aus",
+     "description": "Wegen zunehmender Cyberangriffe in Europa und Kanada laufen 72-Stunden-Notvorratswarnungen an. Sind Sie vorbereitet, wenn digitale Systeme komplett ausfallen?\n\n#CyberAngriff #Europa #Notfall #Technologie",
+     "tags": [
+      "Cyberangriff",
+      "Europa Cybersicherheit",
+      "Kanada Cyberangriff",
+      "Frankreich Notvorrat",
+      "Belgische Zentralbank",
+      "Bargeldwarnung",
+      "KI-Angreifer",
+      "Digitalkrise"
+     ],
+     "long": false,
+     "thumbs": [],
+     "hashtags": [
+      "#CyberAngriff",
+      "#Europa",
+      "#Notfall",
+      "#Technologie"
+     ],
+     "lang": "de",
+     "topic": "Cyberattacks trigger emergency warnings across Western nations",
+     "tts": "edge",
+     "duration": 35.4,
+     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46850604328-de/video.mp4",
+     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46850604328-de/thumb.jpg",
+     "scenes": [
+      {
+       "text": "Cyberangriffe im Westen legen Behörden lahm und lösen den Notstand aus.",
+       "headline": "CYBER-ALARM",
+       "accent": "KRISE",
+       "search": "cyber attack matrix",
+       "style": "headline",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Kanada schließt Regierungsseiten, Frankreich ruft Bürger zu 72-Stunden-Vorrat auf.",
+       "headline": "72 STUNDEN",
+       "accent": "VORRAT",
+       "search": "emergency food supply",
+       "style": "subtitle",
+       "countries": [
+        "CAN",
+        "FRA"
+       ],
+       "country_names": [
+        "Kanada",
+        "Fransa"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "Ex-Vize der belgischen Zentralbank rät, Bargeld für Systemausfälle bereitzuhalten.",
+       "headline": "BARGELD-WARNUNG",
+       "accent": "BANK",
+       "search": "cash money count",
+       "style": "headline",
+       "countries": [
+        "BEL"
+       ],
+       "country_names": [
+        "Belçika"
+       ],
+       "chapter": null
+      },
+      {
+       "text": "KI-gestützte Angreifer zielen auf kritische Infrastruktur und decken globale Sicherheitslücken auf.",
+       "headline": "KI",
+       "accent": "BEDROHUNG",
+       "search": "hacker server room",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Ein Zusammenbruch digitaler Systeme trifft jeden – vom Einkauf bis zur Energieversorgung.",
+       "headline": "DIGITALER ZUSAMMENBRUCH",
+       "accent": "RISIKO",
+       "search": "atm machine offline",
+       "style": "headline",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      },
+      {
+       "text": "Halten Sie Bargeld oder Notvorrat für einen möglichen Ausfall bereit?",
+       "headline": "SIND SIE BEREIT",
+       "accent": "FRAGE",
+       "search": "worried person smartphone",
+       "style": "subtitle",
+       "countries": [],
+       "country_names": [],
+       "chapter": null
+      }
+     ],
+     "chat_id": null,
+     "source": "https://www.youtube.com/watch?v=ReuJPivNpw4",
+     "publish_at": "2026-12-02T09:42:30Z",
+     "elevenlabs": {
+      "used": 32877,
+      "limit": 40000,
+      "left": 7123,
+      "reset_unix": 1797163511
+     },
+     "quota_text": "ElevenLabs: 7.123 / 40.000 karakter kaldı (bu video ücretsiz ses)",
+     "test": false,
+     "instagram": false,
+     "tag": "auto-46850604328-de"
+    }
+   ],
+   "ts": "2026-12-02T09:37:34"
+  }
+ },
  "_removed": [
   "32fa0d1d693a",
   "af6ed91f3a79",
@@ -922,6 +1272,28 @@
     0,
     1,
     2
+   ]
+  },
+  "yt:ReuJPivNpw4": {
+   "stories": [
+    {
+     "title": "Avrupa ve Kuzey Amerika Ülkelerinde Siber Saldırı Uarıları",
+     "facts": "Belçika Merkez Bankası eski Başkan Yardımcısı Tom, bankacılık sektörünün en büyük riskinin siber saldırılar olduğunu belirterek vatandaşlara olası sistem kapanmalarına karşı yanlarında nakit bulundurma uyarısı yaptı. Fransa'da elektrik, su ve internet kesintilerine karşı vatandaşlara 72 saatlik acil durum stoku yapılması çağrısında bulunuldu. Kanada, yapay zeka destekli bilgisayar korsanlarının siber ağları hedef alması nedeniyle bazı kamuya açık web sitelerini kapattığını duyurdu. Çekya dijital kimlik sistemini kapatırken, Yunanistan ve Belçika da kamu kurumlarına yönelik siber saldırılar yaşandığını bildirdi. Avrupa Birliği cephesinden ise bankacılık sisteminde siber güvenlik konusunda yeni düzenlemeler yapılması gerektiği açıklaması geldi.",
+     "score": 8
+    },
+    {
+     "title": "Ukrayna İHA'larında İsrail Teknolojisi Kullanıldığı İddiası",
+     "facts": "İsrail'in Haaretz gazetesinde yer alan habere göre Elon Musk'ın Ukrayna'daki Starlink hizmetini yavaşlatmasının ardından yeni bir teknolojik gelişme yaşandı. Ukrayna ordusunun Rusya içlerindeki hedeflere düzenlediği uzun menzilli İHA saldırılarında İsrailli bir şirketin ürünlerinin kullanıldığı iddia edildi. İsrail menşeli uydu modemlerinin Ukrayna'ya ait insansız hava araçlarına entegre edildiği belirtildi. Bu uydu modemleri sayesinde Ukrayna İHA'larının rotalarını bularak uzun menzilli saldırıları gerçekleştirebildiği ifade edildi.",
+     "score": 8
+    },
+    {
+     "title": "Kızıldeniz'i Korumak İçin Çok Uluslu Görev Gücü Oluşturuldu",
+     "facts": "Kızıldeniz'deki deniz güvenliği ve stratejik gelişmeler üzerine 43 ülke ile Avrupa Birliği temsilcilerinin katıldığı uluslararası bir görüşme gerçekleştirildi. Görüşmelerin ardından Suudi Arabistan yönetimi Kızıldeniz'deki ticari seyrüsefer güvenliğini sağlamak amacıyla açıklama yaptı. Bölgede Kızıldeniz'i korumak üzere çok uluslu yeni bir görev gücü kurulduğu bildirildi. Bu çok uluslu güvenlik mekanizmasında Türkiye, Pakistan, Cibuti, Somali ve Sudan gibi ülkelerin yer alacağı açıklandı.",
+     "score": 7
+    }
+   ],
+   "used": [
+    0
    ]
   }
  },
@@ -1444,6 +1816,22 @@
     "2026-12-01": {
      "actions_dk": 1
     }
+   },
+   "46850604328-f6e1b0": {
+    "2026-12-02": {
+     "actions_dk": 13,
+     "uretilen": 3,
+     "render_sn": 303.8,
+     "render_n": 3,
+     "prov:gemini:ok": 1,
+     "prov:gemini_1:ok": 1,
+     "prov:openrouter_nemotron:ok": 2,
+     "ses:elevenlabs": 1,
+     "ses:edge": 2,
+     "llm_cagri": 3,
+     "ceviri_nemotron": 2,
+     "ses_kota_yedek": 1
+    }
    }
   },
   "gunluk": {
@@ -1571,6 +1959,20 @@
     "prov:make_metin:hata": 1,
     "llm_tamamen_basarisiz": 1,
     "ceviri_yedek": 1
+   },
+   "2026-12-02": {
+    "actions_dk": 13,
+    "uretilen": 3,
+    "render_sn": 303.8,
+    "render_n": 3,
+    "prov:gemini:ok": 1,
+    "prov:gemini_1:ok": 1,
+    "prov:openrouter_nemotron:ok": 2,
+    "ses:elevenlabs": 1,
+    "ses:edge": 2,
+    "llm_cagri": 3,
+    "ceviri_nemotron": 2,
+    "ses_kota_yedek": 1
    }
   }
  }
