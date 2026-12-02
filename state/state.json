@@ -2636,6 +2636,11 @@
     "2026-12-02": {
      "actions_dk": 1
     }
+   },
+   "46943241523-e058f3": {
+    "2026-12-02": {
+     "actions_dk": 1
+    }
    }
   },
   "gunluk": {
@@ -2765,7 +2770,7 @@
     "ceviri_yedek": 1
    },
    "2026-12-02": {
-    "actions_dk": 32,
+    "actions_dk": 33,
     "uretilen": 9,
     "render_sn": 1143.5,
     "render_n": 9,
