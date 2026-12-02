@@ -2631,6 +2631,11 @@
      "ses_kota_yedek": 1,
      "actions_dk": 9
     }
+   },
+   "46927746936-fdec7f": {
+    "2026-12-02": {
+     "actions_dk": 1
+    }
    }
   },
   "gunluk": {
@@ -2760,7 +2765,7 @@
     "ceviri_yedek": 1
    },
    "2026-12-02": {
-    "actions_dk": 31,
+    "actions_dk": 32,
     "uretilen": 9,
     "render_sn": 1143.5,
     "render_n": 9,
