@@ -182,6 +182,11 @@ FORMATS = {  # her video aynı kalıptan çıkmasın (YouTube "şablon/tekrarlı
 }
 
 
+SIGNATURE = {  # her kanalın tanınan, sabit bölümü: izleyici etkisini anlatan sahnenin başlığı
+    "tr": "Türkiye'ye Etkisi", "en": "Why It Matters", "de": "Was bedeutet das?",
+}
+
+
 def build_prompt(payload):
     target = (payload.get("target_lang") or "").lower()[:2]
     p = PROMPT_LONG if payload.get("long") else PROMPT
@@ -194,6 +199,9 @@ def build_prompt(payload):
              f"Bu dili konuşan izleyici için doğal, yerel bir anlatım kullan.\n") + p
     aud = AUDIENCE.get(target or "tr", "hedef")
     p = p.replace("{FORMAT}", FORMATS.get(payload.get("format"), FORMATS["klasik"]))
+    sig = SIGNATURE.get(target or "tr")
+    if sig and not payload.get("long"):
+        p = p.replace("- Son sahne:", f'- KANAL İMZASI: izleyiciye etkiyi anlatan sahnenin "headline" alanı TAM OLARAK "{sig}" olsun.\n- Son sahne:', 1)
     p = p.replace("{AUDIENCE}", aud)
     if target and target != "tr":
         p += ("\nNOT: Bu bir çeviri değil; aynı olayı " + aud + " izleyici için baştan yaz. Onların bildiği örnekleri, "
@@ -1037,7 +1045,7 @@ def headline_events(sc, ev):
         return
     lines = wrap_lines(words, 20 if LANDSCAPE else 10)[:3]
     longest = max(len(l) for l in lines)
-    size = int(min(210 * (0.75 if LANDSCAPE else 1), W * 0.88 / max(1, 0.44 * longest)))
+    size = int(min(210 * (0.75 if LANDSCAPE else 1), W * 0.88 / max(1, (0.56 if theme()["font"] == "Montserrat" else 0.44) * longest)))
     line_h = size * 0.98
     accent = (sc.get("accent") or "").strip().split(" ")[0]
     block_h = line_h * len(lines) + (size * 0.9 if accent else 0)
