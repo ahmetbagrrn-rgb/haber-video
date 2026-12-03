@@ -1,5 +1,5 @@
 {
- "tg_offset": 691897515,
+ "tg_offset": 691897522,
  "owner_chat": 1547879966,
  "processed": [
   "yt:si67TZv2Xxg",
@@ -378,7 +378,8 @@
    "2026-12-01T13:00:00Z",
    "2026-12-01T17:00:00Z",
    "2026-12-01T20:00:00Z",
-   "2026-12-01T23:00:00Z"
+   "2026-12-01T23:00:00Z",
+   "2026-12-03T20:00:00Z"
   ],
   "de": [
    "2026-11-19T18:30:00Z",
@@ -434,7 +435,8 @@
    "2026-12-01T07:00:00Z",
    "2026-12-01T11:00:00Z",
    "2026-12-01T17:00:00Z",
-   "2026-12-01T19:30:00Z"
+   "2026-12-01T19:30:00Z",
+   "2026-12-03T19:30:00Z"
   ],
   "tr": [
    "2026-11-20T06:30:00Z",
@@ -475,7 +477,8 @@
    "2026-12-01T06:30:00Z",
    "2026-12-01T12:30:00Z",
    "2026-12-01T15:30:00Z",
-   "2026-12-01T18:00:00Z"
+   "2026-12-01T18:00:00Z",
+   "2026-12-03T18:00:00Z"
   ]
  },
  "pending": {
@@ -1199,380 +1202,6 @@
     }
    ],
    "ts": "2026-12-02T12:02:59"
-  },
-  "2e10af199098": {
-   "results": [
-    {
-     "title": "Kızıldeniz İçin Çok Uluslu Görev Gücü Kuruldu; Türkiye de Dahil",
-     "description": "Türkiye dahil birçok ülke Kızıldeniz'deki ticari gemileri korumak için çok uluslu yeni bir görev gücü oluşturdu. Sizce bu ittifak bölgedeki saldırıları durdurmaya yeterli mi?\n\n#Kızıldeniz #Türkiye #Donanma #Güvenlik",
-     "tags": [
-      "Kızıldeniz",
-      "Türkiye",
-      "Suudi Arabistan",
-      "ticaret gemisi",
-      "deniz güvenliği",
-      "uluslararası ilişki",
-      "küresel ekonomi",
-      "sevkiyat",
-      "askeri işbirliği",
-      "savunma"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#Kızıldeniz",
-      "#Türkiye",
-      "#Donanma",
-      "#Güvenlik"
-     ],
-     "lang": "tr",
-     "topic": "Multinational task force formed to secure the Red Sea",
-     "tts": "elevenlabs",
-     "duration": 37.63,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46898562759-tr/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46898562759-tr/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Kızıldeniz'deki ticari seyrüseferi korumak amacıyla çok uluslu yeni bir görev gücü kuruldu.",
-       "headline": "Kızıldeniz'de Güvenlik",
-       "accent": "Hamle",
-       "search": "cargo ship red sea",
-       "style": "headline",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Toplantıya kırk üç ülke ile Avrupa Birliği temsilcileri katıldı.",
-       "headline": "43 Ülke",
-       "accent": "Zirve",
-       "search": "international meeting diplomats",
-       "style": "subtitle",
-       "countries": [
-        "SAU",
-        "TUR"
-       ],
-       "country_names": [
-        "Suudi Arabistan",
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Türkiye ile birlikte Pakistan ve Somali gibi stratejik ülkeler bu yeni güvenlik mekanizmasında yer alıyor.",
-       "headline": "Türkiye'nin Rolü",
-       "accent": "İttifak",
-       "search": "naval warship ocean",
-       "style": "headline",
-       "countries": [
-        "TUR",
-        "PAK",
-        "SOM"
-       ],
-       "country_names": [
-        "Türkiye",
-        "Pakistan",
-        "Somali"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Bu rotadaki riskler uluslararası tedarik zincirini tehdit edebiliyor.",
-       "headline": "Kritik Rota",
-       "accent": "Tehdit",
-       "search": "global trade container ship",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Deniz güvenliğinin sağlanması Türkiye'ye gelen ithal ürünlerin maliyetini ve sevkiyat sürelerini etkileyebilir.",
-       "headline": "Ekonomik Etki",
-       "accent": "Maliyet",
-       "search": "port containers warehouse",
-       "style": "headline",
-       "countries": [
-        "TUR"
-       ],
-       "country_names": [
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Sence bu yeni donanma gücü Kızıldeniz'deki kriz kalıcı olarak çözebilecek mi?",
-       "headline": "Kritik Soru",
-       "accent": "Gelecek",
-       "search": "military naval fleet",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=ReuJPivNpw4",
-     "publish_at": "2026-12-02T14:16:07Z",
-     "elevenlabs": {
-      "used": 33350,
-      "limit": 40000,
-      "left": 6650,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 6.650 / 40.000 karakter kaldı (bu video 518 karakter)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46898562759-tr"
-    },
-    {
-     "title": "Multinational Task Force Launched to Secure Red Sea; 43 Nations Join",
-     "description": "A new multinational task force, including Turkey, aims to protect Red Sea shipping amid threats to global supply chains.\n\n#RedSea #Turkey #Navy #Security",
-     "tags": [
-      "Red Sea",
-      "Turkey",
-      "Saudi Arabia",
-      "commercial shipping",
-      "maritime security",
-      "international relations",
-      "global economy",
-      "shipping",
-      "military cooperation",
-      "defense"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#RedSea",
-      "#Turkey",
-      "#Navy",
-      "#Security"
-     ],
-     "lang": "en",
-     "topic": "Multinational task force formed to secure the Red Sea",
-     "tts": "edge",
-     "duration": 30.19,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46898562759-en/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46898562759-en/thumb.jpg",
-     "scenes": [
-      {
-       "text": "A multinational task force was formed to protect Red Sea commercial shipping.",
-       "headline": "Red Sea Security",
-       "accent": "Launch",
-       "search": "cargo ship red sea",
-       "style": "headline",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Forty-three countries and EU representatives attended the meeting.",
-       "headline": "43 Nations",
-       "accent": "Summit",
-       "search": "international meeting diplomats",
-       "style": "subtitle",
-       "countries": [
-        "SAU",
-        "TUR"
-       ],
-       "country_names": [
-        "Suudi Arabistan",
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Turkey, Pakistan, Somalia and other strategic states join the new security mechanism.",
-       "headline": "Turkey’s Role",
-       "accent": "Alliance",
-       "search": "naval warship ocean",
-       "style": "headline",
-       "countries": [
-        "TUR",
-        "PAK",
-        "SOM"
-       ],
-       "country_names": [
-        "Türkiye",
-        "Pakistan",
-        "Somali"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Risks on this route threaten the global supply chain.",
-       "headline": "Critical Route",
-       "accent": "Threat",
-       "search": "global trade container ship",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Securing maritime safety could affect import costs and shipping times for Turkey.",
-       "headline": "Economic Impact",
-       "accent": "Cost",
-       "search": "port containers warehouse",
-       "style": "headline",
-       "countries": [
-        "TUR"
-       ],
-       "country_names": [
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Can this new naval force permanently resolve the Red Sea crisis?",
-       "headline": "Key Question",
-       "accent": "Future",
-       "search": "military naval fleet",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=ReuJPivNpw4",
-     "publish_at": "2026-12-02T14:17:48Z",
-     "elevenlabs": {
-      "used": 33350,
-      "limit": 40000,
-      "left": 6650,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 6.650 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": true,
-     "tag": "auto-46898562759-en"
-    },
-    {
-     "title": "Mehrstaatliche Taskforce für das Rote Meer gegründet – 43 Nationen, darunter Türkei",
-     "description": "Viele Länder, darunter die Türkei, haben eine neue multinationale Taskforce gegründet, um Handelsschiffe im Roten Meer zu schützen. Glauben Sie, dass dieses Bündnis die Angriffe in der Region stoppen kann?\n\n#RotesMeer #Türkei #Marine #Sicherheit",
-     "tags": [
-      "Rotes Meer",
-      "Türkei",
-      "Saudi-Arabien",
-      "Handelsschiff",
-      "Seesicherheit",
-      "Internationale Beziehungen",
-      "Globale Wirtschaft",
-      "Versand",
-      "Militärische Zusammenarbeit",
-      "Verteidigung"
-     ],
-     "long": false,
-     "thumbs": [],
-     "hashtags": [
-      "#RotesMeer",
-      "#Türkei",
-      "#Marine",
-      "#Sicherheit"
-     ],
-     "lang": "de",
-     "topic": "Multinational task force formed to secure the Red Sea",
-     "tts": "edge",
-     "duration": 33.04,
-     "video_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46898562759-de/video.mp4",
-     "thumb_url": "https://github.com/ahmetbagrrn-rgb/haber-video/releases/download/auto-46898562759-de/thumb.jpg",
-     "scenes": [
-      {
-       "text": "Eine neue multinationale Taskforce wurde gegründet, um die Handelsschifffahrt im Roten Meer zu schützen.",
-       "headline": "Sicherheit im Roten Meer",
-       "accent": "Schritt",
-       "search": "cargo ship red sea",
-       "style": "headline",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "43 Länder und EU-Vertreter nahmen an dem Treffen teil.",
-       "headline": "43 Nationen",
-       "accent": "Gipfel",
-       "search": "international meeting diplomats",
-       "style": "subtitle",
-       "countries": [
-        "SAU",
-        "TUR"
-       ],
-       "country_names": [
-        "Suudi Arabistan",
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Die Türkei, Pakistan und Somalia gehören zu den strategischen Partnern dieses Sicherheitsmechanismus.",
-       "headline": "Türkiyes Rolle",
-       "accent": "Bündnis",
-       "search": "naval warship ocean",
-       "style": "headline",
-       "countries": [
-        "TUR",
-        "PAK",
-        "SOM"
-       ],
-       "country_names": [
-        "Türkiye",
-        "Pakistan",
-        "Somali"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Risiken auf dieser Route bedrohen die globale Lieferkette.",
-       "headline": "Kritische Route",
-       "accent": "Bedrohung",
-       "search": "global trade container ship",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      },
-      {
-       "text": "Meeresicherheit beeinflusst Importkosten und Lieferzeiten für die Türkei.",
-       "headline": "Wirtschaftliche Auswirkungen",
-       "accent": "Kosten",
-       "search": "port containers warehouse",
-       "style": "headline",
-       "countries": [
-        "TUR"
-       ],
-       "country_names": [
-        "Türkiye"
-       ],
-       "chapter": null
-      },
-      {
-       "text": "Können die neuen Seestreitkräfte die Krise im Roten Meer dauerhaft lösen?",
-       "headline": "Entscheidende Frage",
-       "accent": "Zukunft",
-       "search": "military naval fleet",
-       "style": "subtitle",
-       "countries": [],
-       "country_names": [],
-       "chapter": null
-      }
-     ],
-     "chat_id": null,
-     "source": "https://www.youtube.com/watch?v=ReuJPivNpw4",
-     "publish_at": "2026-12-02T14:19:35Z",
-     "elevenlabs": {
-      "used": 33350,
-      "limit": 40000,
-      "left": 6650,
-      "reset_unix": 1797163511
-     },
-     "quota_text": "ElevenLabs: 6.650 / 40.000 karakter kaldı (bu video ücretsiz ses)",
-     "test": false,
-     "instagram": false,
-     "tag": "auto-46898562759-de"
-    }
-   ],
-   "ts": "2026-12-02T14:14:38"
   }
  },
  "_removed": [
@@ -1651,7 +1280,8 @@
   "b4f8107a5aff",
   "827fc3543dc7",
   "27e2835d108a",
-  "95dd8e45961c"
+  "95dd8e45961c",
+  "2e10af199098"
  ],
  "reminded": "2026-11-30",
  "yt_stories": {
@@ -2556,6 +2186,15 @@
     "2026-12-03": {
      "actions_dk": 1
     }
+   },
+   "47164099702-517631": {
+    "2026-12-03": {
+     "actions_dk": 15,
+     "onay": 1,
+     "yayin_tr": 1,
+     "make_gonderim_hata": 3,
+     "yayin_de": 1
+    }
    }
   },
   "gunluk": {
@@ -2680,8 +2319,21 @@
     "llm_yedek": 1
    },
    "2026-12-03": {
-    "actions_dk": 4
+    "actions_dk": 19,
+    "onay": 1,
+    "yayin_tr": 1,
+    "make_gonderim_hata": 3,
+    "yayin_de": 1
    }
   }
- }
+ },
+ "yayin_bekliyor": [
+  {
+   "tag": "auto-46898562759-en",
+   "lang": "en",
+   "ts": "2026-12-03T17:49:42",
+   "deneme": 0
+  }
+ ],
+ "_yb_done": []
 }
