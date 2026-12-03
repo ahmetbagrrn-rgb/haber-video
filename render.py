@@ -977,8 +977,26 @@ def esc(s):
     return s.replace("\\", "").replace("{", "(").replace("}", ")").replace("\n", " ")
 
 
+# Her kanalın kendi görsel kimliği (YouTube aynı şablonu paylaşan kanalları tek küme sayabiliyor)
+THEMES = {
+    "en": {"head": "5CE1FF", "soft": "A8EFFF", "word": "FFD400", "strip": "E31A2D", "font": "Anton"},
+    "tr": {"head": "FFD400", "soft": "FFE680", "word": "FF5A36", "strip": "D7141E", "font": "Anton"},
+    "de": {"head": "FFFFFF", "soft": "FFC27A", "word": "FF8A00", "strip": "0F7B6C", "font": "Montserrat"},
+}
+
+
+def theme():
+    return THEMES.get(LANG, THEMES["en"])
+
+
+def assc(rgb):  # "RRGGBB" -> ASS &H00BBGGRR
+    return f"&H00{rgb[4:6]}{rgb[2:4]}{rgb[0:2]}".upper()
+
+
 def ass_head():
     k = 0.72 if LANDSCAPE else 1.0
+    th = theme()
+    CYAN, CYAN_SOFT, YELLOW, F, ST = assc(th["head"]), assc(th["soft"]), assc(th["word"]), th["font"], assc(th["strip"])
     return f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -988,13 +1006,13 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Head,Anton,{int(150*k)},{CYAN},{CYAN},&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,0,6,5,40,40,0,1
+Style: Head,{F},{int(150*k)},{CYAN},{CYAN},&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,0,6,5,40,40,0,1
 Style: Accent,Playfair Display,{int(140*k)},{CYAN_SOFT},{CYAN_SOFT},&H00000000,&H96000000,0,1,0,0,100,100,0,0,1,0,5,5,40,40,0,1
-Style: Word,Anton,{int(96*k)},{YELLOW},{YELLOW},&H00000000,&HA0000000,0,1,0,0,100,100,2,0,1,3,4,5,40,40,0,1
+Style: Word,{F},{int(96*k)},{YELLOW},{YELLOW},&H00000000,&HA0000000,0,1,0,0,100,100,2,0,1,3,4,5,40,40,0,1
 Style: Box,Montserrat,{int(58*k)},{WHITE},{WHITE},&H40000000,&H40000000,1,0,0,0,100,100,0,0,3,18,0,5,40,40,0,1
-Style: Hook,Anton,{int(140*k)},{WHITE},{WHITE},&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,4,7,5,40,40,0,1
-Style: Strip,Anton,{int(74*k)},{WHITE},{WHITE},&H002D1AE3,&H002D1AE3,0,0,0,0,100,100,4,0,3,16,0,5,40,40,0,1
-Style: Follow,Anton,{int(92*k)},{WHITE},{WHITE},&H002D1AE3,&H002D1AE3,0,0,0,0,100,100,3,0,3,22,0,5,40,40,0,1
+Style: Hook,{F},{int(140*k)},{WHITE},{WHITE},&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,4,7,5,40,40,0,1
+Style: Strip,Anton,{int(74*k)},{WHITE},{WHITE},{ST},{ST},0,0,0,0,100,100,4,0,3,16,0,5,40,40,0,1
+Style: Follow,Anton,{int(92*k)},{WHITE},{WHITE},{ST},{ST},0,0,0,0,100,100,3,0,3,22,0,5,40,40,0,1
 Style: Brand,Montserrat,{int(38*k)},{WHITE},{WHITE},&H00000000,&H80000000,1,0,0,0,100,100,1,0,1,0,3,9,48,48,60,1
 """
 
@@ -1074,7 +1092,7 @@ def hook_events(title, sc, ev):
     y = H * 0.36 - (line_h * len(lines)) / 2 + line_h / 2
     t = s0 + 0.05
     for i, ln in enumerate(lines):
-        color = "" if i < len(lines) - 1 or len(lines) == 1 else f"\\c{YELLOW}&"
+        color = "" if i < len(lines) - 1 or len(lines) == 1 else f"\\c{assc(theme()["word"])}&"
         tag = (f"{{\\pos({W // 2},{int(y)})\\fs{size}{color}\\fad(80,150)"
                f"\\fscx125\\fscy125\\t(0,180,\\fscx100\\fscy100)}}")
         ev.append(("Hook", t, s1, tag + esc(ln)))
@@ -1200,7 +1218,7 @@ def compose(clips, voice, ass, total, tv=None):
     out = OUT / "video.mp4"
     logo = channel()["logo"]
     inputs = ["-i", joined, "-i", voice,
-              "-f", "lavfi", "-i", f"color=c=0xE31A2D:s={W}x12:r={FPS}:d={tv:.3f}"]
+              "-f", "lavfi", "-i", f"color=c=0x{theme()['strip']}:s={W}x12:r={FPS}:d={tv:.3f}"]
     fc = (f"[0:v]subtitles=filename='{ass}':fontsdir='{FONTS}'[v1];"
           f"[v1][2:v]overlay=x='-w+w*t/{tv:.3f}':y=0:shortest=1[v2]")
     nxt = 3
