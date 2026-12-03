@@ -10,7 +10,7 @@
     "en",
     "de"
   ],
-  "max_auto_per_day": 5,
+  "max_auto_per_day": 3,
   "max_video_age_days": 4,
   "news_feeds": [
     "https://feeds.bbci.co.uk/news/world/rss.xml",

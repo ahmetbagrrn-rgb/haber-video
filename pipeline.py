@@ -12,6 +12,7 @@ Durum (işlenen videolar, konular, Telegram offset) state/state.json içinde tut
 import datetime as dt
 import html
 import json
+import random
 import math
 import time
 import uuid
@@ -319,10 +320,12 @@ def next_slot(lang, st):
             h, m = map(int, hm.split(":"))
             t = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=tz)
             iso = t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            if t > now + dt.timedelta(minutes=20) and iso not in used:
+            # her slota sabit ama rastgele ±20 dk kayma: kanallar aynı dakikada, makine düzeninde yayın yapmasın
+            tj = t + dt.timedelta(minutes=random.Random(f"{lang}{iso}").randint(-20, 20))
+            if tj > now + dt.timedelta(minutes=20) and iso not in used:
                 st["scheduled"].setdefault(lang, []).append(iso)
                 st["scheduled"][lang] = st["scheduled"][lang][-60:]
-                return iso
+                return tj.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     return ""
 
 
