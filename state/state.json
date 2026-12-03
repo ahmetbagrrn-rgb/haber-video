@@ -1490,6 +1490,11 @@
      "yayin_en": 3,
      "actions_dk": 2
     }
+   },
+   "47177357188-914826": {
+    "2026-12-03": {
+     "actions_dk": 1
+    }
    }
   },
   "gunluk": {
@@ -1614,7 +1619,7 @@
     "llm_yedek": 1
    },
    "2026-12-03": {
-    "actions_dk": 24,
+    "actions_dk": 25,
     "onay": 3,
     "yayin_tr": 3,
     "make_gonderim_hata": 9,
