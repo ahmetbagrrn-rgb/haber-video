@@ -1336,7 +1336,8 @@ def produce(payload, out_dir=None, tag=""):
     W, H = (1920, 1080) if long else (1080, 1920)
     OUT = Path(out_dir or os.environ.get("OUT_DIR", "out"))
     WORK = OUT / "work"
-    USED_IDS, USED_LOCAL = set(), set()
+    # sıfırlanmaz: aynı haberin diğer dillerindeki videolar farklı görüntüyle çıksın (kanallar birbirinin kopyası olmasın)
+    # shortcut: uzun süren dinleyicide set büyür; Pixabay sonuçları tükenirse yerel/harita yedeğine düşer
     MAPS_USED.update({"n": 0, "last": -9, "keys": set()})
     WORK.mkdir(parents=True, exist_ok=True)
     script = make_script(payload)
