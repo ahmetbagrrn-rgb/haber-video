@@ -349,7 +349,7 @@ def queue_or_publish(results, st, header):
     lines = [header, ""]
     for r in results:
         ch = CHANNEL_NAMES.get(r["lang"], r["lang"])
-        where = "Instagram + Facebook fragmanı" if r.get("social_only") else ch + (" + Instagram" if r.get("instagram") else "")
+        where = "Instagram fragmanı" if r.get("social_only") else ch + (" + Instagram" if r.get("instagram") else "")
         lines.append(f"• {where}: {r['title']}\n  {r['video_url']}")
     if results and results[0].get("thumbs"):
         lines.append("\n🖼 A/B küçük resimler:\n" + "\n".join(results[0]["thumbs"]))
@@ -405,7 +405,7 @@ def handle_callback(cb, st):
             slot = "" if (r.get("long") or r.get("social_only")) else next_slot(r["lang"], st)
             r["publish_at"] = slot or soon()
             r["published"] = publish(r)
-            kind = " (Instagram/Facebook fragmanı)" if r.get("social_only") else ""
+            kind = " (Instagram fragmanı)" if r.get("social_only") else ""
             out.append(f"• {ch}{kind}: {to_tr_time(slot) if slot else 'hemen'}")
         except Exception as e:  # noqa  bir dil hata verse de diğerleri yayınlansın
             log("Yayın hatası:", r["lang"], e)
