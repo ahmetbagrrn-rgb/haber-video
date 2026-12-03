@@ -596,7 +596,8 @@ Her olay için:
 - "title": olayın kısa, somut Türkçe adı (kim + ne)
 - "facts": videoda söylenen olgular, Türkçe, 4-7 cümle. İsimler, yerler, rakamlar ve tarihler videoda geçtiği gibi; iddiaları kime ait olduğuyla yaz. Videoda olmayan bilgi EKLEME. Konuşmacının cümlelerini kopyalama, olguları aktar.
 - "score": 1-10 arası haber değeri (somutluk + geniş etki + izleyici ilgisi)
-Sadece JSON döndür: {"stories":[{"title":"...","facts":"...","score":8}]}
+- "audiences": bu haberi GERÇEKTEN merak edecek izleyiciler: "tr" (Türkiye), "en" (ABD), "de" (Almanya/Avusturya/İsviçre). Sadece ilgisi yüksek olanları yaz (ör. Türkiye'yi doğrudan ilgilendiren yerel bir konu ["tr"], NATO/Rusya gerilimi ["en","de","tr"]).
+Sadece JSON döndür: {"stories":[{"title":"...","facts":"...","score":8,"audiences":["tr","en","de"]}]}
 Haber niteliğinde olay yoksa {"stories":[]} döndür."""
 
 
@@ -663,7 +664,8 @@ def youtube_story_candidates(st, ignore_processed=False):
             x = rec["stories"][k]
             out.append({"id": f"{v['id']}#{k}", "video": v["id"], "story": k, "url": v["url"],
                         "published": v["published"], "score": x.get("score") or 5,
-                        "title": x["title"], "text": f"{x['title']}.\n{x['facts']}"})
+                        "title": x["title"], "text": f"{x['title']}.\n{x['facts']}",
+                        "audiences": x.get("audiences")})
     # eski kayıtları temizle
     for vid in list(store)[:-20]:
         store.pop(vid, None)
@@ -711,13 +713,18 @@ def produce_topic(cand, st, header):
             log(f"{lg}: günlük yükleme sınırı ({dlim[lg]}) doldu, bu konu o dilde atlandı")
             return False
         return lg not in limits or len(lw[lg]) < limits[lg]
+    aud = [a for a in (cand.get("audiences") or []) if a in langs]
+    if aud:  # her kanal kendi izleyicisinin ilgilendiği haberi alsın, kanallar birbirinin kopyası olmasın
+        langs = [lg for lg in langs if lg in aud]
     langs = [lg for j, lg in enumerate(langs) if j == 0 or week_ok(lg)]
+    fmts = list(render.FORMATS)
+    k = st.setdefault("format_i", 0)
+    st["format_i"] = k + 1
     for i, lang in enumerate(langs):
         tag = f"auto-{RUN_ID}-{lang}" if not SEQ["n"] else f"auto-{RUN_ID}-{SEQ['n']}-{lang}"
-        pl = {**base, "target_lang": lang}
-        if i > 0 and results:
-            first = results[0]
-            pl = lang_payload(first, lang, {"source": base["source"]})
+        pl = {**base, "target_lang": lang, "format": fmts[(k + i * 2) % len(fmts)]}  # diller farklı biçimde
+        if i > 0 and results and base.get("youtube_url"):
+            pl = lang_payload(results[0], lang, {"source": base["source"]})  # videoyu tekrar izletme
         res = make_video(pl, tag, instagram=(lang in ig_langs))
         if res.get("skip"):
             break

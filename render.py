@@ -111,10 +111,8 @@ Kurallar:
 - Metni yeniden yazma; kullanıcının cümlelerine sadık kal, sadece hafif düzelt ve sadeleştir.
 - TEK OLAY: Videoda yalnızca bir olay anlat. Başka gelişmelerden bahsetme.
 - 1. sahne (ilk 2 saniye) KANCA: Soru DEĞİL; haberin en çarpıcı somut olgusu (kim + ne + rakam/yer). Örnek: "74 ülkede bankalar aynı anda durdu." Selamlama, giriş, "bugün size..." YOK.
-- 2-3. sahne: ne oldu, kim yaptı, ne zaman, nerede; somut ayrıntı ve rakamlarla.
-- 4. sahne: neden önemli; arkasındaki neden ya da büyük resim (analiz). Her videoda farklı bir geçiş cümlesi kullan; kalıp ifade TEKRARLAMA.
-- 5. sahne: izleyiciye etkisi: "{AUDIENCE}" izleyicisini nasıl etkiler (fiyatlar, enerji, güvenlik, seyahat, işler vb.). Kaynakta dayanak yoksa genel ama doğru bir etki yaz, sayı uydurma.
-- Son sahne: izleyiciye doğrudan sorulan, cevaplaması kolay kısa bir soru (evet/hayır ya da tahmin; ör. "Sence İran geri adım atar mı?"). İlk sahneyi tekrar ETME; anlamca ilk sahneye bağlansın ki video döngüye girince akış kopmasın. Bu soru yorum yaptırmak içindir.
+{FORMAT}- Son sahne: izleyiciye doğrudan sorulan, cevaplaması kolay kısa bir soru (evet/hayır ya da tahmin; ör. "Sence İran geri adım atar mı?"). İlk sahneyi tekrar ETME; anlamca ilk sahneye bağlansın ki video döngüye girince akış kopmasın. Bu soru yorum yaptırmak içindir.
+- ANALİZ PAYI: Sahnelerin en az yarısı olguyu tekrar etmek yerine anlamını açıklasın (neden şimdi, kim kazanır/kaybeder, sırada ne var). Yorum olduğunu belli et ("bu, ... anlamına gelebilir"); uzman, kaynak ya da rakam uydurma.
 - Her sahnenin "text" alanı tek cümle, 8-16 kelime. Kısa, aktif, günlük dil; uzun yan cümle yok.
 - TOPLAM UZUNLUK: tüm sahnelerin "text" alanları toplamı en fazla 80 kelime (Türkçe ve Almanca için en fazla 70 kelime). Hedef seslendirme 30-40 saniye; fazlasını kes.
 - "headline": sahnenin özü, 1-3 kısa kelime (rakam varsa rakamı kullan).
@@ -169,6 +167,21 @@ EDİTÖR KURALLARI (kaynak bir YouTube videosu ya da başka bir haber):
 """
 
 
+FORMATS = {  # her video aynı kalıptan çıkmasın (YouTube "şablon/tekrarlı içerik" politikası)
+    "klasik": "- 2-3. sahne: ne oldu, kim yaptı, ne zaman, nerede; somut ayrıntı ve rakamlarla.\n"
+              "- 4. sahne: neden önemli; arkasındaki neden ya da büyük resim (analiz).\n"
+              "- 5. sahne: {AUDIENCE} izleyiciyi nasıl etkiler (fiyatlar, enerji, güvenlik, seyahat, işler); sayı uydurma.\n",
+    "uc_soru": "- Orta sahneleri üç soruya cevap olarak kur, her soru ekranda başlık (headline) olsun: "
+               "\"Ne oldu?\", \"Neden şimdi?\", \"Sırada ne var?\". Her soruya 1 sahne, son cevap {AUDIENCE} izleyiciye etkisiyle bitsin.\n",
+    "rakamlar": "- Orta sahnelerin her biri kaynaktaki TEK bir rakam/veri üzerine kurulsun (headline = rakam) ve o rakamın ne anlama "
+                "geldiğini söylesin. Kaynakta rakam azsa yer, tarih ya da kişi kullan; rakam UYDURMA. Son orta sahne {AUDIENCE} izleyiciye etkisi.\n",
+    "zaman": "- Orta sahneleri kısa bir zaman çizelgesi gibi kur: önce arka plan (bu noktaya nasıl gelindi), sonra tetikleyen olay, "
+             "sonra şu anki durum, sonra olası sonraki adım. Headline'lar zaman ifadesi olsun (ör. \"2022\", \"Dün\", \"Şimdi\", \"Sırada\").\n",
+    "kazanan": "- 2. sahne olayı tek cümlede özetlesin. Sonraki sahneler analiz: bu gelişmeden kim kazanır, kim kaybeder, "
+               "{AUDIENCE} izleyici için ne değişir. Headline'lar \"Kazanan\", \"Kaybeden\" gibi net etiketler olsun.\n",
+}
+
+
 def build_prompt(payload):
     target = (payload.get("target_lang") or "").lower()[:2]
     p = PROMPT_LONG if payload.get("long") else PROMPT
@@ -180,6 +193,7 @@ def build_prompt(payload):
         p = (f"ÇIKTI DİLİ: Kaynak hangi dilde olursa olsun TÜM alanları {name} yaz ve \"lang\" alanına \"{target}\" koy. "
              f"Bu dili konuşan izleyici için doğal, yerel bir anlatım kullan.\n") + p
     aud = AUDIENCE.get(target or "tr", "hedef")
+    p = p.replace("{FORMAT}", FORMATS.get(payload.get("format"), FORMATS["klasik"]))
     p = p.replace("{AUDIENCE}", aud)
     if target and target != "tr":
         p += ("\nNOT: Bu bir çeviri değil; aynı olayı " + aud + " izleyici için baştan yaz. Onların bildiği örnekleri, "
