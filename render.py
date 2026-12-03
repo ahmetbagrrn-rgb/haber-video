@@ -201,7 +201,9 @@ def build_prompt(payload):
     p = p.replace("{FORMAT}", FORMATS.get(payload.get("format"), FORMATS["klasik"]))
     sig = SIGNATURE.get(target or "tr")
     if sig and not payload.get("long"):
-        p = p.replace("- Son sahne:", f'- KANAL İMZASI: izleyiciye etkiyi anlatan sahnenin "headline" alanı TAM OLARAK "{sig}" olsun.\n- Son sahne:', 1)
+        p = p.replace("- Son sahne:", f'- KANAL İMZASI: izleyiciye etkiyi anlatan sahnenin "headline" alanı TAM OLARAK "{sig}" olsun; o sahnenin "text" alanı etkiyi anlatan tam bir cümledir.\n'
+                      '- Biçimdeki soru/etiketler YALNIZCA "headline" alanına yazılır; ayrı sahne yapma, "text" her zaman tam cümle olsun. '
+                      'Toplam sahne sayısı 5-7.\n- Son sahne:', 1)
     p = p.replace("{AUDIENCE}", aud)
     if target and target != "tr":
         p += ("\nNOT: Bu bir çeviri değil; aynı olayı " + aud + " izleyici için baştan yaz. Onların bildiği örnekleri, "
@@ -582,6 +584,25 @@ def verify_script(data, payload, key=None):
     return fixed
 
 
+def merge_label_scenes(data):
+    """Sadece başlıktan ibaret sahneyi (ör. text = "Ne oldu?") at; başlığını bir sonraki sahneye taşı."""
+    sc = data.get("scenes") or []
+    out, carry = [], None
+    for x in sc:
+        t = (x.get("text") or "").strip()
+        if len(t.split()) <= 4 and (t.rstrip("?!. ").lower() == (x.get("headline") or "").rstrip("?!. ").lower()
+                                    or len(t.split()) <= 3):
+            carry = x.get("headline") or t
+            continue
+        if carry:
+            x = {**x, "headline": carry}
+            carry = None
+        out.append(x)
+    if out:
+        data["scenes"] = out
+    return data
+
+
 def make_script(payload):
     if isinstance(payload.get("scenes"), list) and payload["scenes"]:
         log("Sahneler payload'dan geldi")
@@ -637,7 +658,7 @@ def make_script(payload):
                 sys.exit(f"Gemini senaryo üretemedi, Make transkript yedeği de olmadı: {e3}")
             if data.get("skip"):
                 return {"skip": True}
-            return verify_script(data, {**payload, "text": tr_txt[:6000]})
+            return verify_script(merge_label_scenes(data), {**payload, "text": tr_txt[:6000]})
         log("Gemini senaryo üretemedi, alternatif deneniyor:", str(e)[:120])
         try:
             data = llm_call("senaryo", prompt + text, "Yalnızca geçerli JSON döndür.", json_mode=True, ok=good,
@@ -647,7 +668,7 @@ def make_script(payload):
     if data.get("skip"):
         log("Kaynak haber niteliği taşımıyor, atlandı")
         return {"skip": True}
-    return verify_script(data, payload)
+    return verify_script(merge_label_scenes(data), payload)
 
 
 # ---------------------------------------------------------------- 2) Ses
